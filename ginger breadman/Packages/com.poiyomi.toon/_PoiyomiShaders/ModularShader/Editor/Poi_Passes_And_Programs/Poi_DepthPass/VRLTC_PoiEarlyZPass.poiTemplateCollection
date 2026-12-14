@@ -1,0 +1,69 @@
+#T#EarlyZEnablePrefix
+//ifex isNotAnimated(_RenderingEarlyZEnabled) && _RenderingEarlyZEnabled==0
+
+#T#EarlyZEnableSuffix
+//endex
+
+#T#EarlyZPassTags
+Name "EarlyZ"
+Tags { "LightMode" = "ForwardBase" }
+
+#T#EarlyZPassStencil
+Stencil
+{
+    Ref [_StencilRef]
+    ReadMask [_StencilReadMask]
+//ifex _StencilType==1
+    Comp [_StencilCompareFunction]
+//endex
+
+//ifex _StencilType==0
+    CompBack [_StencilBackCompareFunction]
+    CompFront [_StencilFrontCompareFunction]
+//endex
+}
+
+#T#EarlyZPassBlendSettings
+ZWrite On
+Cull [_Cull]
+ZClip [_ZClip]
+ColorMask 0
+Offset [_OffsetFactor], [_OffsetUnits]
+
+#T#EarlyZPassOnlyKeywords
+#pragma multi_compile_instancing
+#pragma dynamic_branch _ FOG_LINEAR
+#pragma dynamic_branch _ FOG_EXP
+#pragma dynamic_branch _ FOG_EXP2
+#define POI_PASS_DEPTH_ONLY
+
+#T#EarlyZPassKeywords
+#K#DEPTH_PASS_KEYWORDS
+
+#K#DEPTH_PASS_PRAGMA_PROGRAMS
+
+#T#EarlyZPassPropertyVariables
+#K#DEPTH_PROPERTY_VARIABLES
+#K#DEPTH_PROPERTY_VARIABLES_EXPOSED
+
+#T#EarlyZPassPrograms
+#K#VERTEX_DEPTH_DATA_STRUCTURES
+#K#VERTEX_DEPTH_FUNCTIONS_EARLY
+#K#VERTEX_DEPTH_FUNCTIONS
+#K#VERTEX_DEPTH_FUNCTIONS_LATE
+#K#VERTEX_DEPTH_ONLY_PROGRAM
+
+#K#HULLDOMAIN_DEPTH_ONLY_PROGRAM
+#K#GEOMETRY_DEPTH_ONLY_PROGRAM
+
+#K#FRAGMENT_DEPTH_DATA_STRUCTURES
+#K#FRAGMENT_DEPTH_FUNCTIONS_EARLY
+#K#FRAGMENT_DEPTH_FUNCTIONS
+#K#FRAGMENT_DEPTH_FUNCTIONS_LATE
+#K#FRAGMENT_DEPTH_ONLY_PROGRAM
+
+#T#EarlyZProperties
+[ToggleUI] _RenderingEarlyZEnabled ("Early Z", Float) = 0
+
+#T#PoiEarlyZVariables
+float _RenderingEarlyZEnabled;

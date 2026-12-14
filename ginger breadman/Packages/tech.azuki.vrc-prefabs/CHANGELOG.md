@@ -1,0 +1,82 @@
+# Version 3.7.7
+- Fixed missing blendshapes for Brow movement.
+
+# Version 3.7.6
+- Fixed UI bug when changing Rotation Values VRC in Eye Look component.
+
+# Version 3.7.5
+- Create VAP Full Controllers as last child objects.
+- Unity 2022 fix for VRC Gizmos.
+- UI fixes.
+- Replaced Pupil Dilation Prefab with VRC Eye Look.
+
+## Version 3.6.0
+- Deprecate Transform section for smoothing components.
+- UI updates.
+- Added dialog box before converting VRC Avatar Descriptor Enhancements to VRCFury Full Controller.
+- Updated order of items for VRC Avatar Descriptor Enhancements & VRCFury Full Controller.
+- Fix Smoothing compatibility will non-global physbone & contacts under Full Controllers.
+- Added Global FrameTime.
+- Improve VRC Eye Look component.
+- Clamped eye rotation for diagonals.
+- Deprecated Better Blink prefab & Eye Rotation prefab.
+- Added VRC Eye Look component.
+
+## Version 3.3.3
+- Fixed VRC Contact & Physbone smoothing parameter names.
+- Animation property finder tool.
+- Improved blendshape list viewer.
+- Added `VAP/GestureRight/Idle` to logarithmic gestures.
+- Fixed logarithmic gestures parameters not set as synced.
+- Added  Animation Combiner component.
+
+## Version 3.2.1
+- Disable face tracking debug on upload.
+- Avatar eyes are only controlled by one eye direction for non-face tracking.
+- Deprecated mesh matcap.
+- Updated derp blendtree.
+
+## Version 3.1.18
+- Update Menu tooltips.
+- Changes to Menu feature.
+- Unity 2022 fix.
+- Fixed light mode colors for UI.
+- Improve performance of Wall Collider animator.
+- Fixed bug where menu path field is locked for toggles with no menu path.
+- Allow overriding menu paths for VRCFury full controllers & toggles.
+- Handle edge case to avoid double wrap.
+- Added more context menu options for Menu.
+- Parameters are unsynced and not saved instead of removed for VAP components.
+- Fixed recording not working for Skinned Mesh Renderer.
+- Rebranding.
+- Update UI colors.
+- New Skinned Mesh Renderer component with better features.
+- Display Physbone colliders & Avatar colliders.
+- Deprecated prefabs that can be replaced by components.
+- Tail wag can no longer be animated if it's off.
+- Added new VAP components for smoothing physbone and contacts parameters.
+- Cleaned up UV Bake Tool.
+- Physbone Gizmos now supports Contacts & improved Physbone Gizmos tool.
+
+## Version 3.0.13
+- Set PupilDilationFoward value to 0.5 by default in animator.
+- Improved Dilation Tracking blending with Emulated Dilation.
+- Updated Face Tracking Parameter Behaviors to handle auto corrective behaviors.
+- Added Viseme sensitivity control.
+- Eye Rotation Sensitivity changed to only affect User Eye Tracking.
+- Added new toggle for Pupil Dilation Emulation (enabled by default), can be combined with Dilation Tracking.
+- VRChat Face Tracking implementation!
+- Improved Ear Twitch logic.
+- Custom eye blink no longer uses a bit parameter.
+- Removed old face tracking implementation.
+
+## Version 2.0.4
+- Improved sound quality of audio files.
+- Improved Blendtree Smoothing to be accurate across framerates (gestures, interactions & facetracking).
+- Updated blinking to transition logarithmically instead of linearly, increased delay for blinking.
+- Added TongueRoll support for Face Tracking.
+- Added complimentary Eye Look blendshape support.
+- Added Pupil Smoothing prefab.
+- Reduce size of contact for pupil focus.
+- Update GogoLoco menus.
+- Removed Feral animations.

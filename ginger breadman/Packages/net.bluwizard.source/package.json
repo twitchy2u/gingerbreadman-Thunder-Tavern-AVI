@@ -1,0 +1,19 @@
+{
+  "name": "net.bluwizard.source",
+  "displayName": "BluWizard LABS - Source",
+  "version": "3.0.1",
+  "unity": "2022.3",
+  "description": "BluWizard's Package of Esssential Stuff and Gimmicks that she uses across their Projects. You will find some interesting and possibly useless gimmicks in here.",
+  "url": "https://github.com/BluWizard10/BluSource.git",
+  "hideInEditor": false,
+  "gitDependencies": {},
+  "vpmDependencies": {},
+  "author": {
+    "name": "BluWizard",
+    "email": "17975114+BluWizard10@users.noreply.github.com",
+    "url": "https://bluwizard.net"
+  },
+  "legacyPackages": [
+    "com.bluwizard.sdk"
+  ]
+}

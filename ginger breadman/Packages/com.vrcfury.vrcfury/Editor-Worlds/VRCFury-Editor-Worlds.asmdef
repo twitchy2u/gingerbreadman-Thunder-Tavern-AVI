@@ -1,0 +1,100 @@
+{
+    "name": "VRCFury-Editor-Worlds",
+    "rootNamespace": "VF",
+    "references": [
+        "VRCFury",
+        "com.vrcfury.udon",
+        "com.vrcfury.udonbehaviours",
+        "VRCFury-Editor-Common",
+        "VRC.SDKBase.Editor.BuildPipeline",
+        "VRC.SDKBase.Editor",
+        "VRC.SDK3.Editor",
+        "VRC.Udon",
+        "VRC.Udon.Editor",
+        "VRC.Udon.Serialization.OdinSerializer",
+        "UdonSharp.Runtime",
+        "UdonSharp.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "System.Collections.Immutable.dll",
+        "VRCSDKBase.dll",
+        "VRC.Dynamics.dll",
+        "VRCSDK3.dll",
+        "VRC.SDK3.Dynamics.PhysBone.dll",
+        "VRC.SDK3.Dynamics.Contact.dll",
+        "VRC.SDK3.Dynamics.Constraint.dll",
+        "VRCSDKBase-Editor.dll",
+        "VRCCore-Editor.dll",
+        "VRC.Udon.Common.dll",
+        "0Harmony.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UDON",
+        "VRCF_WORLDS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "",
+            "define": "VRCF_WORLDS"
+        },
+        {
+            "name": "com.vrchat.avatars",
+            "expression": "",
+            "define": "VRCF_AVATARS"
+        },
+        {
+            "name": "com.vrchat.base",
+            "expression": "3.7.5",
+            "define": "VRCSDK_HAS_ACTIVE_BUILD_TYPE"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_UDONSHARP_CREATE_SCRIPT_WITH_PATH"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_FIXED_UDONSHARP_SERIALIZATION_NRE"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_FIXED_UDONSHARP_INSPECTOR_FIRST_DRAW"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_FIXED_UDONSHARP_UPGRADE_PERFORMANCE"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_FIXED_WORLD_BUILD_RELOAD_BUILD_FLAG"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_FIXED_UDON_ON_DISABLE_IN_EDITOR"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "[3.7.4-persistence-beta.1,3.10.5)",
+            "define": "VRCSDK_NEEDS_CLIENTSIM_PERSISTENCE_FIXES"
+        },
+        {
+            "name": "com.vrchat.worlds",
+            "expression": "3.10.5",
+            "define": "VRCSDK_HAS_FIXED_CLIENTSIM_EDITOR_ONLY_CLEANUP"
+        }
+    ],
+    "noEngineReferences": false
+}

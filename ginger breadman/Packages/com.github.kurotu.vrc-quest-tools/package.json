@@ -1,0 +1,28 @@
+{
+    "name": "com.github.kurotu.vrc-quest-tools",
+    "version": "3.0.5",
+    "displayName": "VRCQuestTools",
+    "description": "Editor extension to support uploading VRChat Android avatars",
+    "unity": "2022.3",
+    "author": {
+        "name": "kurotu"
+    },
+    "changelogUrl": "https://kurotu.github.io/VRCQuestTools/docs/changelog?lang=auto",
+    "documentationUrl": "https://kurotu.github.io/VRCQuestTools/?lang=auto",
+    "license": "MIT",
+    "licensesUrl": "https://github.com/kurotu/VRCQuestTools/blob/master/LICENSE.txt",
+    "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "2.0.2"
+    },
+    "vpmDependencies": {
+        "com.vrchat.avatars": "^3.9.0"
+    },
+    "url": "https://github.com/kurotu/VRCQuestTools/releases/download/v3.0.5/com.github.kurotu.vrc-quest-tools-3.0.5.zip",
+    "legacyFolders": {
+        "Assets\\KRT\\VRCQuestTools": "bb6bc9dbb414049cebd82117a7ccb2c1",
+        "Assets\\KRT\\VRCQuestToolsExtra": "0d11585594bb9756382a21acad43a616"
+    },
+    "legacyPackages": [
+        "com.github.kurotu.vrc-quest-tools-extra"
+    ]
+}

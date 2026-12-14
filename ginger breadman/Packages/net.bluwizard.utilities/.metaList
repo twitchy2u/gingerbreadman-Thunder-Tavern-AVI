@@ -1,0 +1,17 @@
+./LICENSE.md.meta
+./Editor.meta
+./package.json.meta
+./Runtime/LocalAudio.meta
+./Runtime/LocalAudio/LocalAudioPlayer.cs.meta
+./Runtime/LocalAudio/BluUtilities.LocalAudio.asmdef.meta
+./Editor/BluUtilities.Editor.asmdef.meta
+./Editor/CurveEditorFix.cs.meta
+./Editor/MuscleLimitCopier.cs.meta
+./Editor/FindEmissionAnimations.cs.meta
+./Editor/TMPAutoImporter.cs.meta
+./Editor/FindAlphaAnimatingClips.cs.meta
+./Editor/LocalAudioPlayerEditor.cs.meta
+./Editor/AnimatorPaneWidthFix.cs.meta
+./README.md.meta
+./Runtime.meta
+./CHANGELOG.md.meta

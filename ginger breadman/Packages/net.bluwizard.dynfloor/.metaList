@@ -1,0 +1,17 @@
+./Dynamic VRC Floor.prefab.meta
+./LICENSE.md.meta
+./README.md.meta
+./Runtime/Animations/whenJumping.anim.meta
+./Runtime/Animations/whenFalling.anim.meta
+./Runtime/Animations/whenGrounded.anim.meta
+./Runtime/Animations/Dynamic VRC Floor Collider.controller.meta
+./Runtime/Animations.meta
+./Runtime/Blu Menu.png.meta
+./Runtime/DynamicFloor.asmdef.meta
+./Runtime/Floor Collider.png.meta
+./CHANGELOG.md.meta
+./package.json.meta
+./Editor.meta
+./Runtime.meta
+./Editor/DynamicFloor.Editor.asmdef.meta
+./Editor/AddDynamicFloorCollider.cs.meta

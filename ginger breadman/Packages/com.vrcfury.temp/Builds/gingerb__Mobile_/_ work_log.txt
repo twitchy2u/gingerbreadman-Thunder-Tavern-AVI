@@ -1,0 +1,637 @@
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Action.controller:
+* Created fresh
+* Merged in 3 layers and 65 parameters from controller Packages/gogoloco/Runtime/GoGo/GoLoco/ControllersWD/GoLocoActionWD.controller
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Additive.controller:
+* Created fresh
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Base.controller:
+* Created fresh
+* Merged in 3 layers and 75 parameters from controller Packages/gogoloco/Runtime/GoGo/GoLoco/ControllersWD/GoLocoBaseWD.controller
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury FX.controller:
+* Created fresh
+* Merged in 3 layers and 26 parameters from controller Packages/gogoloco/Runtime/GoGo/GoLoco/ControllersWD/GoLocoFXBeyondWD.controller
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Gesture.controller:
+* Created fresh
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury IKPose.controller:
+* Created fresh
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Other.asset:
+* Created fresh
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Other.asset (gingerbread(Clone)):
+* Imported from Packages/nadena.dev.ndmf/__Generated/gingerbreadmanV1.3 (Mobile)(Clone)/_assets/assets.asset (gingerbread(Clone))
+* Loaded expression parameters for mutation from Packages/nadena.dev.ndmf/__Generated/gingerbreadmanV1.3 (Mobile)(Clone)/_assets/assets.asset (gingerbread(Clone)) (3 entries)
+* Merged in 1 expression parameters from Assets/!!MunchieCensorBar/!Prefabs/mute self.asset
+* Merged in 21 expression parameters from Packages/gogoloco/Runtime/GoGo/GoLoco/MainMenu/GoBeyondParameters.asset
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury Sitting.controller:
+* Created fresh
+* Merged in 3 layers and 29 parameters from controller Packages/gogoloco/Runtime/GoGo/GoLoco/ControllersWD/GoLocoSittingWD.controller
+
+Packages/com.vrcfury.temp/Builds/gingerb__Mobile_/VRCFury TPose.controller:
+* Created fresh
+
+Desktop/Mobile Object Alignment:
+* Matched Avatar Root by object path.
+
+Armature Link Forced Names:
+* Moved GogoLoco Beyond (VRCFury)/Beyond Prefab to Beyond Prefab using the configured merge name.
+
+Write Defaults Report:
+Mode: Auto
+Set Write Defaults OFF on all layers.
+
+Original state counts by playable layer:
+* Base: 10 off
+* Additive: 2 additive-off
+* Gesture: 16 off
+* Action: 28 off
+* Sitting: 6 off
+* TPose: 1 off
+* IKPose: 1 off
+
+States with inconsistent Write Defaults:
+* Additive | Idle | Upright Idle
+* Additive | Idle | Empty
+
+Resting state after ApplyDuringUpload:
+(gingerbreadmanV1.3 (Mobile)(Clone)/CensorBarControllermute 1/CensorBarCensored GameObject m_IsActive) = 0
+  via ApplyDuringUploadBuilder.Apply on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1
+
+Menu Changes:
+* Created the avatar's output menu (FullControllerBuilder.Apply on gingerbreadmanV1.3 (Mobile)/GogoLoco Beyond (VRCFury) → Avatar Descriptor on gingerbreadmanV1.3 (Mobile))
+* Rewrote parameter VRCEmote to Go/VRCEmote on controls imported from Packages/gogoloco/Runtime/GoGo/GoLoco/MainMenu/GoBeyondMainMenu.asset (FullControllerBuilder.Apply on gingerbreadmanV1.3 (Mobile)/GogoLoco Beyond (VRCFury))
+* Merged menu Packages/gogoloco/Runtime/GoGo/GoLoco/MainMenu/GoBeyondMainMenu.asset (FullControllerBuilder.Apply on gingerbreadmanV1.3 (Mobile)/GogoLoco Beyond (VRCFury))
+  - <b>GoGo Loco
+  - <b>GoGo Loco/(unnamed)
+  - <b>GoGo Loco/(unnamed)
+  - <b>GoGo Loco/(unnamed)/<b>Standing
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Wave
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Clap
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Point
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Cheer
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Dance
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Backflip
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Sad
+  - <b>GoGo Loco/(unnamed)/<b>Standing/<b>Die
+  - <b>GoGo Loco/(unnamed)/<b>Seated
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Raise
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Clap
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Point
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Laught
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Drunm
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Shake
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Disaprove
+  - <b>GoGo Loco/(unnamed)/<b>Seated/<b>Disbelief
+  - <b>GoGo Loco/(unnamed)/<b>T Spin
+  - <b>GoGo Loco/(unnamed)/<b>T Pose
+  - <b>GoGo Loco/(unnamed)/<b>Knockback
+  - <b>GoGo Loco/(unnamed)
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>/<b>
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>Widest
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>Wide
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>Default
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>Hovering
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/<b><size=23><line-height=100%><voffset=24.5em>GoGo Loco By Franada/<b>
+  - <b>GoGo Loco/(unnamed)
+  - <b>GoGo Loco/(unnamed)/<b>Station
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>Angle
+  - <b>GoGo Loco/(unnamed)/<b>Speed
+  - <b>GoGo Loco/(unnamed)/<b>Drop
+  - <b>GoGo Loco/(unnamed)/<b>
+  - <b>GoGo Loco/(unnamed)/<b>Dash
+  - <b>GoGo Loco/(unnamed)/<b>Dash/<b>ON \/ OFF
+  - <b>GoGo Loco/(unnamed)/<b>Dash/<b> Distance
+  - <b>GoGo Loco/(unnamed)/<b>Dash/<b>
+  - <b>GoGo Loco/(unnamed)
+  - <b>GoGo Loco/(unnamed)
+* Added RadialPuppet Color Shift (ToggleBuilder.Apply on gingerbreadmanV1.3 (Mobile))
+* Sorted the root menu by component build order: Color Shift, <b>GoGo Loco (FinalizeMenuService.Apply on gingerbreadmanV1.3 (Mobile))
+* Initialized the missing parameter field on Color Shift for menu tool compatibility (FinalizeMenuService.Apply on gingerbreadmanV1.3 (Mobile))
+* Removed the unused submenu link on <b>GoGo Loco/ /<b>T Spin because it is a RadialPuppet (FinalizeMenuService.Apply on gingerbreadmanV1.3 (Mobile))
+
+Resting state after ApplyImplicitRestingStates:
+(gingerbreadmanV1.3 (Mobile)(Clone)/CensorBarControllermute 1/CensorBarCensored GameObject m_IsActive) = 0
+  via RestingStateService.ApplyImplicitRestingStates on gingerbreadmanV1.3 (Mobile) → VRCFury on CensorBarControllermute 1
+
+Armature Link Report:
+* CensorBarControllermute 1/CensorBarCensored → Armature/Hips/spine/Chest/upper Chest/Neck/Head
+* GogoLoco Beyond (VRCFury)/Head → Armature/Hips/spine/Chest/upper Chest/Neck/Head
+
+Bounding Box Report:
+Largest renderer before adjustment: Body
+Sum of bounds extents after including the avatar root: 1.389585 m
+
+Bounds in world axes (meters, centers relative to avatar root):
+* Armature/Hips/spine/Chest/upper Chest/Neck/Head/[VF425] CensorBarCensored/Original Object
+  Before: center (0.006, 1.057, 0.161), size (0.163013, 0.021789, 0.0198038)
+  After:  center (0.006, 1.057, 0.161), size (0.163013, 0.021789, 0.0198038)
+* Body
+  Before: center (0.00237874, 0.500593, 0.0188868), size (1.20968, 1.00917, 0.560313)
+  After:  center (0.00237874, 0.500593, 0.0188868), size (1.20968, 1.00917, 0.560313)
+
+Resting state after ApplyToggleRestingState:
+(gingerbreadmanV1.3 (Mobile)(Clone)/Body SkinnedMeshRenderer material._EmissionColor.r) = 1
+  via ToggleBuilder.ApplyRestingState on gingerbreadmanV1.3 (Mobile)
+(gingerbreadmanV1.3 (Mobile)(Clone)/Body SkinnedMeshRenderer material._EmissionColor.g) = 1
+  via ToggleBuilder.ApplyRestingState on gingerbreadmanV1.3 (Mobile)
+(gingerbreadmanV1.3 (Mobile)(Clone)/Body SkinnedMeshRenderer material._EmissionColor.b) = 1
+  via ToggleBuilder.ApplyRestingState on gingerbreadmanV1.3 (Mobile)
+(gingerbreadmanV1.3 (Mobile)(Clone)/Body SkinnedMeshRenderer material._EmissionColor.a) = 1
+  via ToggleBuilder.ApplyRestingState on gingerbreadmanV1.3 (Mobile)
+
+Tracking Control Conflict Report:
+Consumers (vrcf blink / visemes): No
+Inhibitors (vrcf actions affecting tracking control): No
+Tracking Control Contributors:
+* FullControllerBuilder.Apply on gingerbreadmanV1.3 (Mobile)/GogoLoco Beyond (VRCFury)
+* VRC Avatar Descriptor
+
+Pruned controller content:
+* Removed layer AllParts from Gesture because it has no valid animations or behaviours
+* Removed layer [VF23] Base Mask from Action because it has no valid animations or behaviours
+* Removed layer Base Layer from FX because it has no valid animations or behaviours
+* Removed layer [VF144] Base from FX because it has no valid animations or behaviours
+
+LayerToTree Optimizer:
+* [VF139] Defaults: Kept as a layer
+  This is the vrcf defaults layer
+* [VF144] Go/Beyond: Kept as a layer
+  Contains submachine
+* [VF144] Go/Beyond Prefab: Optimized
+* [VF139] Color Shift: Kept as a layer
+  On contains a non-static clip whose keys are not confined to its endpoints
+* [VF142] MuteSelf: Optimized
+* [VF85] TrackingConflictResolverService: Optimized
+* [VF85] VRCF Tracking Control Actor: Kept as a layer
+  Layer weight is 0, not 1
+* [VF85] FrameTime Counter: Kept as a layer
+  Time contains a non-static clip that is long enough to notice the animation
+
+Build Info:
+VRCFury: 1.1544.0
+Unity: 2022.3.22f1
+VRChat SDK Base: 3.10.7
+VRChat SDK Avatars: 3.10.7
+Target: iOS
+Mode: Upload
+
+Write Defaults still inconsistent: No
+d4rkAvatarOptimizer enabled: No
+DexProtect installed: No
+OSC haptics disabled: No
+NDMF installed: Yes
+VRCFury disabled in Play Mode: No
+VRCFury disabled on upload: No
+Constrained proportions disabled: No
+Automatic constraint upgrade disabled: No
+Bloodborne installed: No
+VPM manifest missing: No
+
+Packages:
+adjerry91.vrcft.templates 7.0.5
+com.anatawa12.avatar-optimizer 1.9.25
+com.anatawa12.gists 0.25.3
+com.anatawa12.liltoon-vat 1.0.2
+com.anatawa12.multi-unity-package-exporter 0.1.1
+com.anatawa12.vrc-constraints-converter 0.1.3
+com.github.kurotu.krt-material-tools 1.1.0
+com.github.kurotu.vrc-quest-tools 3.0.5
+com.llealloo.audiolink 3.1.2
+com.poiyomi.thryeditor 2.74.4
+com.poiyomi.toon 10.0.32
+com.unity.burst 1.8.12
+com.unity.collab-proxy 2.3.1
+com.unity.collections 2.1.4
+com.unity.editorcoroutines 1.0.0
+com.unity.ext.nunit 1.0.6
+com.unity.feature.development 1.0.1
+com.unity.ide.rider 3.0.28
+com.unity.ide.visualstudio 2.0.22
+com.unity.ide.vscode 1.2.5
+com.unity.mathematics 1.2.6
+com.unity.modules.ai 1.0.0
+com.unity.modules.androidjni 1.0.0
+com.unity.modules.animation 1.0.0
+com.unity.modules.assetbundle 1.0.0
+com.unity.modules.audio 1.0.0
+com.unity.modules.cloth 1.0.0
+com.unity.modules.director 1.0.0
+com.unity.modules.imageconversion 1.0.0
+com.unity.modules.imgui 1.0.0
+com.unity.modules.jsonserialize 1.0.0
+com.unity.modules.particlesystem 1.0.0
+com.unity.modules.physics 1.0.0
+com.unity.modules.physics2d 1.0.0
+com.unity.modules.screencapture 1.0.0
+com.unity.modules.subsystems 1.0.0
+com.unity.modules.terrain 1.0.0
+com.unity.modules.terrainphysics 1.0.0
+com.unity.modules.tilemap 1.0.0
+com.unity.modules.ui 1.0.0
+com.unity.modules.uielements 1.0.0
+com.unity.modules.umbra 1.0.0
+com.unity.modules.unityanalytics 1.0.0
+com.unity.modules.unitywebrequest 1.0.0
+com.unity.modules.unitywebrequestassetbundle 1.0.0
+com.unity.modules.unitywebrequestaudio 1.0.0
+com.unity.modules.unitywebrequesttexture 1.0.0
+com.unity.modules.unitywebrequestwww 1.0.0
+com.unity.modules.vehicles 1.0.0
+com.unity.modules.video 1.0.0
+com.unity.modules.vr 1.0.0
+com.unity.modules.wind 1.0.0
+com.unity.modules.xr 1.0.0
+com.unity.nuget.mono-cecil 1.11.4
+com.unity.nuget.newtonsoft-json 3.2.1
+com.unity.performance.profile-analyzer 1.2.2
+com.unity.postprocessing 3.4.0
+com.unity.settings-manager 2.0.1
+com.unity.sysroot 2.0.10
+com.unity.sysroot.linux-x86_64 2.0.9
+com.unity.test-framework 1.1.33
+com.unity.testtools.codecoverage 1.2.5
+com.unity.textmeshpro 3.0.6
+com.unity.timeline 1.7.6
+com.unity.toolchain.linux-x86_64 2.0.11
+com.unity.ugui 1.0.0
+com.unity.xr.legacyinputhelpers 2.1.10
+com.unity.xr.management 4.4.0
+com.unity.xr.oculus 4.2.0
+com.vrcfury.temp 0.0.0
+com.vrcfury.vrcfury 1.1544.0
+com.vrchat.avatars 3.10.7
+com.vrchat.base 3.10.7
+com.vrchat.core.vpm-resolver 0.1.29
+dev.vrlabs.av3manager 2.1.2
+dev.vrlabs.final-ik-stub 1.9.3
+gogoloco 1.8.6
+jp.lilxyzw.anythingreplacer 1.1.0
+jp.lilxyzw.avatar-utils 2.1.2
+jp.lilxyzw.editortoolbox 2.0.2
+jp.lilxyzw.lilemo 1.2.0
+jp.lilxyzw.lilpbr 1.0.0
+jp.lilxyzw.liltoon 2.4.1
+jp.lilxyzw.lilycalinventory 1.5.2
+jp.lilxyzw.ndmfmeshsimplifier 0.3.0
+jp.lilxyzw.nontoon 0.3.0
+jp.lilxyzw.outlinesmoother 1.1.0
+jp.lilxyzw.shadercore 0.3.0
+jp.whiteflare.avatartools 1.15.0
+jp.whiteflare.unlitwf 2.15.0
+jp.whiteflare.unlitwf.texpack 1.3.0
+nadena.dev.misc-vrc-tools 0.0.8
+nadena.dev.modular-avatar 1.19.5
+nadena.dev.modular-avatar.resonite 0.0.49
+nadena.dev.ndmf 1.15.1
+net.bluwizard.dynfloor 2.0.0
+net.bluwizard.hierarchy 1.15.1
+net.bluwizard.poipresets 2.1.2
+net.bluwizard.source 3.0.1
+net.bluwizard.utilities 0.4.1
+tech.azuki.vrc-prefabs 3.7.7
+vrchat.blackstartx.gesture-manager 3.9.9
+vrchat.jordo.easyquestswitch 1.4.0
+wholesomevr.sps-configurator 3.0.1
+
+VRChat Avatar Preprocessors:
+-2147483648  VF.Hooks.RunPreprocessorsOnlyOncePatch+StartCheck
+-2147483647  VF.Hooks.AvatarPreprocessStartHook
+-2147483647  VF.Hooks.PreProcessingFailureCheckHook+FailureCheckStart
+-2147483647  VF.Hooks.WhenBlueprintIdReadyHook+VrcPreuploadHook
+-2147483548  VF.Hooks.OriginalContactsHook
+-2147483548  VF.Hooks.OriginalPathsHook
+-100000  KRT.VRCQuestTools.NonDestructive.FallbackAvatarCallback
+-11000  nadena.dev.ndmf.VRChat.BuildFrameworkPreprocessHook
+-10000  jp.lilxyzw.editortoolbox.vrchat.Preprocessor
+-10000  VF.Hooks.VrcPreuploadHook
+-2048  PreprocessCallbackBehaviours
+-1025  nadena.dev.ndmf.VRChat.BuildFrameworkOptimizeHook
+-1024  nadena.dev.modular_avatar.core.editor.ReplacementRemoveAvatarEditorOnly
+-1024  VF.Hooks.VrcsdkFixes.KeepEditorOnlyComponentsLongerHook+VrcfRemoveEditorOnlyObjects
+-1024  AssignAvatarNetworkIDs
+0  Anatawa12.AvatarOptimizer.DetectPlayerBuildErrorUnityBug
+0  Thry.ThryEditor.UploadCallbacks.VRCAutoAnchor
+100  Thry.ThryEditor.ShaderOptimizer+LockMaterialsOnUpload
+100  UnlitWF.WF_ShaderPreprocessor+WF_PreprocessorForVRCSDK3Avatar
+100  lilToon.External.VRChatModule
+2147483547  VF.Hooks.ParameterCompressorHook
+2147483647  KRT.VRCQuestTools.Ndmf.VRCQuestToolsActualPerformanceCallback
+2147483647  KRT.VRCQuestTools.NonDestructive.ActualPerformanceCallback
+2147483647  nadena.dev.modular_avatar.core.editor.ReplacementRemoveIEditorOnly
+2147483647  VF.Hooks.AudioLinkFixes.AudioLinkPlayModeRefreshHook
+2147483647  VF.Hooks.PreProcessingFailureCheckHook+FailureCheckEnd
+2147483647  VF.Hooks.VrcsdkFixes.KeepEditorOnlyComponentsLongerHook+VrcfRemoveEditorOnlyComponents
+2147483647  nadena.dev.ndmf.VRChat.ForceReinitPhysBonesHook
+2147483647  nadena.dev.ndmf.VRChat.ForceReinitVRCConstraintsHook
+
+Build Step Timing:
+* 5056.5 ms  SaveAssetsService.Run on gingerbreadmanV1.3 (Mobile) (59)
+* 1391.8 ms  FullControllerBuilder.Apply on gingerbreadmanV1.3 (Mobile)/GogoLoco Beyond (VRCFury) (144)
+* 1140.8 ms  Updating the build progress window
+* 530.8 ms  TrackingConflictResolverService.Apply on gingerbreadmanV1.3 (Mobile) (85)
+* 112.2 ms  CloneAllControllersService.Apply on gingerbreadmanV1.3 (Mobile) (104)
+* 89.6 ms  Closing build context and importing generated assets
+* 68.4 ms  ActionConflictResolverService.Apply on gingerbreadmanV1.3 (Mobile) (23)
+* 26.9 ms  Setting up build services
+* 26.3 ms  ToggleBuilder.Apply on gingerbreadmanV1.3 (Mobile) (139)
+* 19.6 ms  Opening the build progress window
+* 15.2 ms  FixMenuIconTexturesService.Apply on gingerbreadmanV1.3 (Mobile) (83)
+* 14.9 ms  SpsAutoUpgradeService.Apply on gingerbreadmanV1.3 (Mobile) (79)
+* 14.8 ms  ArmatureLinkService.Apply on gingerbreadmanV1.3 (Mobile) (34)
+* 13.5 ms  Applying resting states between build phases
+* 12.8 ms  LayerToTreeService.Apply on gingerbreadmanV1.3 (Mobile) (43)
+* 12.2 ms  FixHumanoidHipsService.Apply on gingerbreadmanV1.3 (Mobile) (55)
+* 11.4 ms  ParameterPlatformAlignmentService.PrepareFullControllers on gingerbreadmanV1.3 (Mobile) (15)
+* 10.6 ms  Collecting VRCFury components
+* 8.7 ms  FixMasksService.FixGestureFxConflict on gingerbreadmanV1.3 (Mobile) (41)
+* 8.4 ms  ApplyDuringUploadBuilder.Apply on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1 (141)
+* 7.9 ms  NoBadControllerParamsService.Apply on gingerbreadmanV1.3 (Mobile) (44)
+* 7.6 ms  FullControllerBuilder.Apply on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1 (143)
+* 6.9 ms  TreeFlatteningService.Optimize on gingerbreadmanV1.3 (Mobile) (33)
+* 6.2 ms  Closing the build progress window
+* 6.1 ms  BoundingBoxFixService.Apply on gingerbreadmanV1.3 (Mobile) (71)
+* 5.7 ms  FixWriteDefaultsService.RecordAllDefaults on gingerbreadmanV1.3 (Mobile) (70)
+* 5.6 ms  FixMipmapStreamingService.Apply on gingerbreadmanV1.3 (Mobile) (10)
+* 5.5 ms  RemoveNonQuestMaterialsService.Apply on gingerbreadmanV1.3 (Mobile) (36)
+* 4.5 ms  AnimatorLayerControlOffsetService.Fix on gingerbreadmanV1.3 (Mobile) (77)
+* 4.5 ms  UpgradeToVrcConstraintsService.Apply on gingerbreadmanV1.3 (Mobile) (48)
+* 4.4 ms  FinalizeMenuService.Apply on gingerbreadmanV1.3 (Mobile) (4)
+* 4.1 ms  FixAnimatedPhysbonesService.Apply on gingerbreadmanV1.3 (Mobile) (20)
+* 3.7 ms  CleanupEmptyLayersService.Apply on gingerbreadmanV1.3 (Mobile) (29)
+* 3.2 ms  AvatarBindingStateService.ApplyModifiedMaterialProperties on gingerbreadmanV1.3 (Mobile) (42)
+* 3.2 ms  AnimatorLayerControlOffsetService.RecordBase on gingerbreadmanV1.3 (Mobile) (77)
+* 3.1 ms  MenuChangesService.Apply on gingerbreadmanV1.3 (Mobile) (67)
+* 3.1 ms  SpsOptionsService.MoveMenus on gingerbreadmanV1.3 (Mobile) (8)
+* 2.8 ms  ArmatureLinkService.ApplyForceMergedNamesEarly on gingerbreadmanV1.3 (Mobile) (34)
+* 2.8 ms  ToggleBuilder.ApplyRestingState on gingerbreadmanV1.3 (Mobile) (139)
+* 2.6 ms  Preparing the avatar
+* 2.4 ms  RestingStateService.ApplyImplicitRestingStates on gingerbreadmanV1.3 (Mobile) (9)
+* 2.3 ms  FixAudioService.Apply on gingerbreadmanV1.3 (Mobile) (75)
+* 2.3 ms  BakeHapticSocketsService.Apply on gingerbreadmanV1.3 (Mobile) (27)
+* 2.3 ms  Scheduling build steps
+* 2.2 ms  AddDebugParamService.Apply on gingerbreadmanV1.3 (Mobile) (88)
+* 2.1 ms  FixWriteDefaultsService.DetermineWriteDefaultsStrategy on gingerbreadmanV1.3 (Mobile) (70)
+* 1.7 ms  FixTreeLengthService.Apply on gingerbreadmanV1.3 (Mobile) (76)
+* 1.7 ms  ToggleBuilder.ApplyExclusiveTags on gingerbreadmanV1.3 (Mobile) (139)
+* 1.6 ms  IsObjectEnabledService.Apply on gingerbreadmanV1.3 (Mobile) (11)
+* 1.5 ms  FaceTrackingService.Apply on gingerbreadmanV1.3 (Mobile) (74)
+* 1.4 ms  SeparateDescriptorBlendshapesService.Apply on gingerbreadmanV1.3 (Mobile) (13)
+* 1.3 ms  ChangeSpsChannelsService.Apply on gingerbreadmanV1.3 (Mobile) (66)
+* 1.3 ms  FaceTrackingService.CaptureInitialState on gingerbreadmanV1.3 (Mobile) (74)
+* 1.1 ms  FixDoubleFxService.Apply on gingerbreadmanV1.3 (Mobile) (22)
+* 1.1 ms  Saving pending assets before the build
+* 1.1 ms  AnimatorHolderService.ApplyAfter on gingerbreadmanV1.3 (Mobile) (62)
+* 1.0 ms  DisableSyncForAapsService.Apply on gingerbreadmanV1.3 (Mobile) (47)
+* 1.0 ms  MakeControllerNamesUniqueService.Apply on gingerbreadmanV1.3 (Mobile) (94)
+* 0.9 ms  FixPartiallyWeightedAapsService.Apply on gingerbreadmanV1.3 (Mobile) (82)
+* 0.9 ms  MakeAllSyncedDriversLocalService.Apply on gingerbreadmanV1.3 (Mobile) (16)
+* 0.9 ms  FixWriteDefaultsService.AdjustWriteDefaults on gingerbreadmanV1.3 (Mobile) (70)
+* 0.9 ms  FixMasksService.FixMasks on gingerbreadmanV1.3 (Mobile) (41)
+* 0.8 ms  ObjectTreeService.Apply on gingerbreadmanV1.3 (Mobile) (63)
+* 0.8 ms  BakeHapticPlugsService.ApplySpsRewrites on gingerbreadmanV1.3 (Mobile) (60)
+* 0.8 ms  FloatToDriverService.Apply on gingerbreadmanV1.3 (Mobile) (3)
+* 0.7 ms  Entering build context
+* 0.7 ms  ExpressionParamsService.CaptureBeforeBuild on gingerbreadmanV1.3 (Mobile) (84)
+* 0.6 ms  AnimatorHolderService.ApplyBefore on gingerbreadmanV1.3 (Mobile) (62)
+* 0.6 ms  HideAnnoyingGizmosService.HideAddedComponents on gingerbreadmanV1.3 (Mobile) (5)
+* 0.6 ms  BakeHapticVersionsService.Apply on gingerbreadmanV1.3 (Mobile) (45)
+* 0.5 ms  FinalValidationService.Apply on gingerbreadmanV1.3 (Mobile) (37)
+* 0.5 ms  SaveDebugCopiesService.SaveBefore on gingerbreadmanV1.3 (Mobile) (51)
+* 0.5 ms  BakeHapticPlugsService.ApplyEarlyBake on gingerbreadmanV1.3 (Mobile) (60)
+* 0.4 ms  HandGestureDisablingService.Apply on gingerbreadmanV1.3 (Mobile) (102)
+* 0.4 ms  VRCFuryHapticTouchReceiverBuilder.Apply on gingerbreadmanV1.3 (Mobile) (56)
+* 0.4 ms  FixEmptyMotionService.Apply on gingerbreadmanV1.3 (Mobile) (69)
+* 0.4 ms  WorldDropService.Apply on gingerbreadmanV1.3 (Mobile) (49)
+* 0.4 ms  RemoveLegacyFaceTrackingService.Apply on gingerbreadmanV1.3 (Mobile) (14)
+* 0.4 ms  ToggleBuilder.Apply on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1 (142)
+* 0.3 ms  HideAnnoyingGizmosService.CollectExistingComponents on gingerbreadmanV1.3 (Mobile) (5)
+* 0.3 ms  FullControllerBuilder.ApplyOldToggle on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1 (143)
+* 0.3 ms  ObjectCacheService.CaptureInitialState on gingerbreadmanV1.3 (Mobile) (38)
+* 0.3 ms  ParticleSystemFixService.Apply on gingerbreadmanV1.3 (Mobile) (32)
+* 0.3 ms  EnsureAnimationSafeNamesService.Apply on gingerbreadmanV1.3 (Mobile) (35)
+* 0.3 ms  FixInvalidAnimatorService.Apply on gingerbreadmanV1.3 (Mobile) (31)
+* 0.2 ms  VRCFuryHapticTouchSenderBuilder.Apply on gingerbreadmanV1.3 (Mobile) (53)
+* 0.2 ms  BakeHapticPlugsService.Apply on gingerbreadmanV1.3 (Mobile) (60)
+* 0.2 ms  ParameterInjectService.Validate on gingerbreadmanV1.3 (Mobile) (50)
+* 0.2 ms  BakeHapticSocketsService.ForceSocketsOn on gingerbreadmanV1.3 (Mobile) (27)
+* 0.2 ms  BakeGlobalCollidersService.Apply on gingerbreadmanV1.3 (Mobile) (87)
+* 0.2 ms  Marking the built avatar
+* 0.1 ms  RemoveDefaultControllersService.Apply on gingerbreadmanV1.3 (Mobile) (7)
+* 0.1 ms  RemoveVrcGlobalsFromExpressionParamsService.Apply on gingerbreadmanV1.3 (Mobile) (89)
+* 0.1 ms  NoUnsetPlayableLayersService.Apply on gingerbreadmanV1.3 (Mobile) (91)
+* 0.1 ms  RemoveExtraDescriptorsService.Apply on gingerbreadmanV1.3 (Mobile) (39)
+* 0.1 ms  FixWriteDefaultsService.PositionDefaultsLayer on gingerbreadmanV1.3 (Mobile) (70)
+* 0.1 ms  FinalizeAvatarDescriptorService.Apply on gingerbreadmanV1.3 (Mobile) (95)
+* 0.1 ms  SaveDebugCopiesService.SaveAfter on gingerbreadmanV1.3 (Mobile) (51)
+* 0.0 ms  ToggleBuilder.ApplyExclusiveTags on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1 (142)
+* 0.0 ms  ToggleBuilder.ApplyRestingState on gingerbreadmanV1.3 (Mobile)/CensorBarControllermute 1 (142)
+* 0.0 ms  FullControllerBuilder.ApplyOldToggle on gingerbreadmanV1.3 (Mobile)/GogoLoco Beyond (VRCFury) (144)
+
+Main VRCFury build time: 8724.6 ms
+
+Desktop/Mobile Parameter Alignment:
+Matched 7 synced parameter names.
+
+Expression Parameters:
+Before processing: 24 synced bits
+After processing: 48 synced bits
+Available budget: 256 bits
+
+Animation Binding Changes:
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_idle_left_far.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_idle_left_near.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_idle_right_far.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_idle_right_near.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_left_far.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_left_near.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_right_far.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_X/go_dash_right_near.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_backward_far.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_backward_near.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_forward_far.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_forward_near.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_idle_far_backward.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_idle_far_forward.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_idle_near_backward.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Dash/Dash_Z/go_dash_idle_near_foward.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Fly_Boost/go_flying_down.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Fly_Boost/go_flying_drop.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Fly_Boost/go_flying_off.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Fly_Boost/go_flying_on.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Fly_Boost/go_flying_strait.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Fly/Prefab_Animation/Fly_Boost/go_flying_up.anim
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Enabled to VRCRotationConstraint.m_Enabled.
+  - Rewrote 'Beyond Prefab/Fly/Rotation' / RotationConstraint.m_Weight to VRCRotationConstraint.GlobalWeight.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothFloatX +.anim
+  - Rewrote '' / Animator.VelocityXSmooth to Animator.Go/VelocityXSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothFloatX-.anim
+  - Rewrote '' / Animator.VelocityXSmooth to Animator.Go/VelocityXSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothFloatY +.anim
+  - Rewrote '' / Animator.VelocityYSmooth to Animator.Go/VelocityYSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothFloatY -.anim
+  - Rewrote '' / Animator.VelocityYSmooth to Animator.Go/VelocityYSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothFloatZ +.anim
+  - Rewrote '' / Animator.VelocityZSmooth to Animator.Go/VelocityZSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothFloatZ -.anim
+  - Rewrote '' / Animator.VelocityZSmooth to Animator.Go/VelocityZSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothVelocity +.anim
+  - Rewrote '' / Animator.VelocityMagnitudeSmooth to Animator.Go/VelocityMagnitudeSmooth.
+* Packages/gogoloco/Runtime/GoGo/GoLoco/Animations/Clips/Smooth/go_SmoothVelocity -.anim
+  - Rewrote '' / Animator.VelocityMagnitudeSmooth to Animator.Go/VelocityMagnitudeSmooth.
+
+

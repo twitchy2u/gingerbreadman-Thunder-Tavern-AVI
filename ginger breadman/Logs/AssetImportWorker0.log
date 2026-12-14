@@ -1,0 +1,480 @@
+Unity Editor version:    2022.3.22f1 (887be4894c44)
+Branch:                  2022.3/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #1 SMP PREEMPT_DYNAMIC Wed Nov 25 04:30:35 UTC 2026
+Kernel version:          7.3.5-ogc3.1.fc45.x86_64
+Architecture:            x86_64
+Available memory:        23932 MB
+Using pre-set license
+Pro License: YES
+
+(Unity:148608): Gtk-CRITICAL **: 20:03:41.425: gtk_window_set_default_icon: assertion 'GDK_IS_PIXBUF (icon)' failed
+
+(Unity:148608): GLib-GObject-CRITICAL **: 20:03:41.425: g_object_unref: assertion 'G_IS_OBJECT (object)' failed
+Desktop is 4920 x 2160 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+/run/media/1tb/unity/projects/ginger breadman
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+44411
+Successfully changed project path to: /run/media/1tb/unity/projects/ginger breadman
+/run/media/1tb/unity/projects/ginger breadman
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [139977470944832] Host "[IP] 192.168.10.124 [Port] 0 [Flags] 2 [Guid] 763946918 [EditorId] 763946918 [Version] 1048832 [Id] LinuxEditor(16,192.168.10.124) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [139977470944832] Host "[IP] 192.168.10.124 [Port] 0 [Flags] 2 [Guid] 763946918 [EditorId] 763946918 [Version] 1048832 [Id] LinuxEditor(16,192.168.10.124) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 16.78 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+Initialize engine version: 2022.3.22f1 (887be4894c44)
+[Subsystems] Discovering subsystems at path /run/media/1tb/unity/2022.3.22f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /run/media/1tb/unity/projects/ginger breadman/Assets
+GLX Extensions: GLX_ARB_context_flush_control GLX_ARB_create_context GLX_ARB_create_context_no_error GLX_ARB_create_context_profile GLX_ARB_create_context_robustness GLX_ARB_fbconfig_float GLX_ARB_framebuffer_sRGB GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_buffer_age GLX_EXT_create_context_es2_profile GLX_EXT_create_context_es_profile GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_EXT_no_config_context GLX_EXT_swap_control GLX_EXT_swap_control_tear GLX_EXT_texture_from_pixmap GLX_EXT_visual_info GLX_EXT_visual_rating GLX_MESA_copy_sub_buffer GLX_MESA_gl_interop GLX_MESA_query_renderer GLX_MESA_swap_control GLX_OML_sync_control GLX_SGIS_multisample GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGIX_visual_select_group GLX_SGI_make_current_read GLX_SGI_video_sync 
+Renderer: AMD Radeon RX 6700 XT (radeonsi, navi22, ACO, DRM 3.64, 7.3.5-ogc3.1.fc45.x86_64)
+Vendor:   AMD
+Version:  4.6 (Core Profile) Mesa 26.3.1
+GLES:     0
+ GL_AMD_conservative_depth GL_AMD_depth_clamp_separate GL_AMD_draw_buffers_blend GL_AMD_framebuffer_multisample_advanced GL_AMD_gpu_shader_int64 GL_AMD_multi_draw_indirect GL_AMD_performance_monitor GL_AMD_pinned_memory GL_AMD_query_buffer_object GL_AMD_seamless_cubemap_per_texture GL_AMD_shader_stencil_export GL_AMD_shader_trinary_minmax GL_AMD_texture_texture4 GL_AMD_vertex_shader_layer GL_AMD_vertex_shader_viewport_index GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ARB_ES2_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_ES3_compatibility GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_conservative_depth GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_dist
+ance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_elements_base_vertex GL_ARB_draw_indirect GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragment_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_shader GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel
+_buffer_object GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoking_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_stencil_export GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_
+clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map_array GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_feedback_overflow_query GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex
+_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ATI_blend_equation_separate GL_ATI_meminfo GL_ATI_texture_float GL_ATI_texture_mirror_once GL_EXT_EGL_image_storage GL_EXT_EGL_image_storage_compression GL_EXT_EGL_sync GL_EXT_abgr GL_EXT_blend_equation_separate GL_EXT_debug_label GL_EXT_demote_to_helper_invocation GL_EXT_depth_bounds_test GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_mesh_shader GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_pixel_buffer_object GL_EXT_polygon_offset_clamp GL_EXT_provoking_vertex GL_EXT_semaphore GL_EXT_semaphore_fd GL_EXT_shader_clock GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shader_s
+amples_identical GL_EXT_texture_array GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture_integer GL_EXT_texture_mirror_clamp GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_snorm GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_IBM_multimode_draw_arrays GL_INTEL_blackhole_render GL_KHR_blend_equation_advanced GL_KHR_context_flush_control GL_KHR_debug GL_KHR_no_error GL_KHR_parallel_shader_compile GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_KHR_shader_subgroup GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_MESA_pack_invert GL_MESA_shader_integer_functions GL_MESA_texture_const_ba
+ndwidth GL_MESA_texture_signed_rgba GL_NVX_gpu_memory_info GL_NV_alpha_to_coverage_dither_control GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_copy_image GL_NV_depth_clamp GL_NV_packed_depth_stencil GL_NV_shader_atomic_int64 GL_NV_texture_barrier GL_NV_timeline_semaphore GL_OES_EGL_image GL_S3_s3tc
+OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle 1359957088
+Initialize mono
+Mono path[0] = '/run/media/1tb/unity/2022.3.22f1/Editor/Data/Managed'
+Mono path[1] = '/run/media/1tb/unity/2022.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/run/media/1tb/unity/2022.3.22f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56608
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.021031 seconds.
+- Loaded All Assemblies, in  0.266 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 214 ms
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.560 seconds
+Domain Reload Profiling: 825ms
+	BeginReloadAssembly (64ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (5ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (106ms)
+		LoadAssemblies (64ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (104ms)
+			TypeCache.Refresh (102ms)
+				TypeCache.ScanAssembly (92ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (560ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (516ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (379ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (93ms)
+			ProcessInitializeOnLoadMethodAttributes (38ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'System.Runtime.CompilerServices.Unsafe.dll' with different versions detected, using 'Packages/com.vrchat.base/Runtime/VRCSDK/Dependencies/Managed/System.Runtime.CompilerServices.Unsafe.dll, AssemblyName=System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Packages/nadena.dev.modular-avatar.resonite/Managed/System.Runtime.CompilerServices.Unsafe.dll, AssemblyName=System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.816 seconds
+Refreshing native plugins compatible for Editor in 7.17 ms, found 1 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+VTPException: Port 9002 is already in use. Ensure that you are only running one instance of Unity at a time, and that any other applications are not using port 9002
+  at VRC.SDKBase.Editor.VRChatTestProtocolSDKServer.ListenerLoop (System.Threading.CancellationToken cancellationToken) [0x00195] in <7fb887759c9749ffa346d8afb7b9fe3e>:0 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+Cysharp.Threading.Tasks.UniTaskScheduler:PublishUnobservedTaskException(Exception) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTaskScheduler.cs:90)
+VRC.SDKBase.Editor.<ListenerLoop>d__4:MoveNext()
+Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoid`1:Run() (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/CompilerServices/StateMachineRunner.cs:104)
+Cysharp.Threading.Tasks.Awaiter:Callback(Object) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTask.Threading.cs:218)
+System.Threading.QueueUserWorkItemCallback:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem()
+System.Threading.ThreadPoolWorkQueue:Dispatch()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback()
+
+(Filename: ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTaskScheduler.cs Line: 90)
+
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Found TMP Essential Resources in this Unity Project.
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BluUtilities.TMPAutoImporter:OnProjectLoadedInEditor () (at ./Packages/net.bluwizard.utilities/Editor/TMPAutoImporter.cs:31)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes () (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/net.bluwizard.utilities/Editor/TMPAutoImporter.cs Line: 31)
+
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  3.790 seconds
+Domain Reload Profiling: 4600ms
+	BeginReloadAssembly (107ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (5ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (640ms)
+		LoadAssemblies (390ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (300ms)
+			TypeCache.Refresh (261ms)
+				TypeCache.ScanAssembly (233ms)
+			ScanForSourceGeneratedMonoScriptInfo (31ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (3791ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3609ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (78ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (406ms)
+			ProcessInitializeOnLoadMethodAttributes (3035ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
+Refreshing native plugins compatible for Editor in 7.83 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.06 ms.
+[WF][Version] VersionCheck Succeed, LatestVersion is 2026/11/01 (2.15.0)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:LogFormat (UnityEngine.LogType,string,object[])
+UnityEngine.Debug:LogFormat (string,object[])
+UnlitWF.WF_VersionCheck/<Execute>d__4:MoveNext () (at ./Packages/jp.whiteflare.unlitwf/Editor/Scripts/WF_VersionCheck.cs:93)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: ./Packages/jp.whiteflare.unlitwf/Editor/Scripts/WF_VersionCheck.cs Line: 93)
+
+Unloading 5812 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 252 unused Assets / (31.9 MB). Loaded Objects now: 6273.
+Memory consumption went from 422.8 MB to 391.0 MB.
+Total: 33.877871 ms (FindLiveObjects: 0.583276 ms CreateObjectMapping: 0.217155 ms MarkObjects: 10.731297 ms  DeleteObjects: 22.345503 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:scripting/monoscript/fileName/FBIKChain.cs: 279a1c406cbea5952b14caf09214940a -> 
+  custom:scripting/monoscript/fileName/BipedReferences.cs: ebdae258632e26172bbebc64c6d92338 -> 
+  custom:scripting/monoscript/fileName/IKSolverVRBodyPart.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/IKSolverFABRIK.cs: 62522b1feb24bb906c9dd75aa88b8508 -> 
+  custom:scripting/monoscript/fileName/IKSolverLeg.cs: 9cabb4e531dd59359949bc8e7ae6d27e -> 
+  custom:scripting/monoscript/fileName/FullBodyBipedIK.cs: e5e813b5a42b53dcbce747b3ae834b15 -> 
+  custom:scripting/monoscript/fileName/SolverManager.cs: 385aa9e2b30bb6d97e7a30a4894fbd99 -> 
+  custom:scripting/monoscript/fileName/IKSolverAim.cs: 107f1ce15dd78a10578f4572806e58f7 -> 
+  custom:scripting/monoscript/fileName/IKSolverVR.cs: 4812dfd987dc11868bac37adc545eff0 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:scripting/monoscript/fileName/IKSolverVRArm.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:scripting/monoscript/fileName/GrounderFBBIK.cs: 635e5a3d440987258be1fecec30f872b -> 
+  custom:scripting/monoscript/fileName/FABRIKChain.cs: c1c4972f725e21f667d6d87500f29bf0 -> 
+  custom:scripting/monoscript/fileName/IKSolverVRSpine.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:scripting/monoscript/fileName/FBBIKHeadEffector.cs: e3066653fa86f8f38cfd7053fcf5c310 -> 
+  custom:scripting/monoscript/fileName/GrounderQuadruped.cs: c3ce387a71ec5e69d45b53b3c6412cbe -> 
+  custom:CustomObjectIndexerAttribute: 232f87dd983dbecb2a4e21e08eb2cef8 -> 
+  custom:scripting/monoscript/fileName/IKExecutionOrder.cs: 691696e1a94c2a4903e1293b3cf58df8 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/RotationLimitSpline.cs: f8912be4c8466cc962a8938612b4d4d8 -> 
+  custom:scripting/monoscript/fileName/LegIK.cs: 89f8e698f7692b6000bb77fb7f216dfa -> 
+  custom:scripting/monoscript/fileName/Grounding.cs: 728c3ceaac1c087d3b7df19e7542788e -> 
+  custom:scripting/monoscript/fileName/BipedIKSolvers.cs: 2958905c872bdb49abe846c0f0fcdf68 -> 
+  custom:scripting/monoscript/fileName/FBBIKArmBending.cs: 419216fdff30849d882c6f9e5925e01e -> 
+  custom:scripting/monoscript/fileName/IK.cs: 329891e3a6b602a651aa830e0dad94fe -> 
+  custom:scripting/monoscript/fileName/IKMappingSpine.cs: e6b26384dab05fc62bfe921d430725e5 -> 
+  custom:scripting/monoscript/fileName/IKSolverVRLocomotion.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:scripting/monoscript/fileName/IKSolverVRUtilities.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:scripting/monoscript/fileName/RotationLimitAngle.cs: 4fc768fb722b35e7d3ef96c8879caed7 -> 
+  custom:scripting/monoscript/fileName/GrounderVRIK.cs: e4590c3890f644c2e3f9695681b7c36e -> 
+  custom:scripting/monoscript/fileName/IKSolverFullBody.cs: d66d83668309c59e3f39fa0df9011629 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:scripting/monoscript/fileName/IKEffector.cs: 1d7d83e083d94724335b05d381cf9fa1 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/LookAtIK.cs: a8c521d893c8c8ad04c80cadad6841bd -> 
+  custom:AudioImporter_EditorPlatform: 2f0ff77a95e0ac474e3e8eeba4e2f7cb -> 
+  custom:scripting/monoscript/fileName/TwistRelaxer.cs: e61192d7865b91b2d8ceb7868fd0d803 -> 
+  custom:scripting/monoscript/fileName/IKMappingLimb.cs: 55fd0eba356368df21bf869231fc13ff -> 
+  custom:scripting/monoscript/fileName/FABRIK.cs: 18da886bce6f144d32ff298d5b195fc4 -> 
+  custom:scripting/monoscript/fileName/IKSolver.cs: 5bfbb04f8e2adcddd24fc9049e9c720d -> 
+  custom:scripting/monoscript/fileName/IKSolverVRFootstep.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:scripting/monoscript/fileName/VRIK.cs: a0db8f8d24249eb50d3d733e687f1a0a -> 
+  custom:scripting/monoscript/fileName/GrounderIK.cs: 7ce41a44ee81172b0f83fe09e9797804 -> 
+  custom:scripting/monoscript/fileName/LimbIK.cs: c62d32c8c380a501c65379e75154a041 -> 
+  custom:scripting/monoscript/fileName/IKSolverHeuristic.cs: d24c4c2ea28acffce9b8130c5a1eedcb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/RotationLimit.cs: 318e0ddd7bdf812e4e67b3b587ecfbac -> 
+  custom:scripting/monoscript/fileName/FABRIKRoot.cs: 5b3bf8073ddd6a6e3299d1f4057f5f29 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/IKSolverTrigonometric.cs: 6af7fdf17bf0672a1bdd6ea6f2f8fa0c -> 
+  custom:scripting/monoscript/fileName/TrigonometricIK.cs: 3bd2cf85798d872c708815860361eb3c -> 
+  custom:scripting/monoscript/fileName/IKSolverCCD.cs: 34a23bc28f12d47bbf0a4e4722b6ee05 -> 
+  custom:scripting/monoscript/fileName/IKSolverFullBodyBiped.cs: d287435eac2226cbec24ee9eaaa7dd41 -> 
+  custom:scripting/monoscript/fileName/RotationLimitPolygonal.cs: c7c30492c4f818f00fc14b6fe3521d7f -> 
+  custom:scripting/monoscript/fileName/IKSolverVRLeg.cs: 394e95130448b3bcf5c7dca4d6a9dff3 -> 
+  custom:scripting/monoscript/fileName/IKMapping.cs: 2d85aaf9ea55fed9ca9a8664a27c71e8 -> 
+  custom:scripting/monoscript/fileName/IKSolverLookAt.cs: 1b9131b7a33cf86eb5804bcd946495e6 -> 
+  custom:scripting/monoscript/fileName/Constraints.cs: 7dd99b56195fff4e8b91ae378423ae21 -> 9861c4969b86559432dee939e0495387
+  custom:scripting/monoscript/fileName/BipedIK.cs: d71736c3f53aa7d325d1ec32c4829d0e -> 
+  custom:scripting/monoscript/fileName/Grounder.cs: d3f325db20f289de46a2662885662a6d -> 
+  custom:scripting/monoscript/fileName/IKSolverLimb.cs: 10e0c4e00d387c2985d18873e777ef48 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/RotationLimitHinge.cs: 238ea5aabcb7ddd27bea26d1b7660f03 -> 
+  custom:scripting/monoscript/fileName/IKMappingBone.cs: 0c25efa0387b051a1ce608706f32088e -> 
+  custom:scripting/monoscript/fileName/IKSolverFABRIKRoot.cs: 0960833ffc8744d3361ac01d57931a94 -> 
+  custom:scripting/monoscript/fileName/IKConstraintBend.cs: 0ae2d366b3b28c8b6005466dac1966ee -> 
+  custom:scripting/monoscript/fileName/AimIK.cs: 3143539ad2ae18afa45c4d87b3512101 -> 
+  custom:scripting/monoscript/fileName/CCDIK.cs: c70d8d8991ff3500317fb498ee483a80 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 143983.483092 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/NuhUhMat.mat
+  artifactKey: Guid(f3f998ea1c98c0f489415b69c0df5bfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/NuhUhMat.mat using Guid(f3f998ea1c98c0f489415b69c0df5bfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f022d4599ca746f8ab77136ca7b418f8') in 0.155630 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.002098 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/IDontThinkSoMat.mat
+  artifactKey: Guid(c1a41dd5bc4000148bba6767bcbf3595) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/IDontThinkSoMat.mat using Guid(c1a41dd5bc4000148bba6767bcbf3595) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '095b9c76408e83cf6558123e1c3a0472') in 0.111869 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.098613 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/KissMeTexture.png
+  artifactKey: Guid(52e4450efb4bca445af8c2788ccfb49e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/KissMeTexture.png using Guid(52e4450efb4bca445af8c2788ccfb49e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7b74d0e8ca06c9fdf0bc073cbdde6c12') in 0.123916 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.017050 seconds.
+  path: Assets/Gingerbread/prefab/gingerbreadmanV1.3 (Mobile).prefab
+  artifactKey: Guid(0d8f940fd07192cb8ac7a8d0afdc3893) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Gingerbread/prefab/gingerbreadmanV1.3 (Mobile).prefab using Guid(0d8f940fd07192cb8ac7a8d0afdc3893) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7872f0d63a90b8423de4034dbb2ba062') in 0.611439 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3870
+========================================================================
+Received Import Request.
+  Time since last request: 0.030494 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/CensoredMat.mat
+  artifactKey: Guid(44664e4d6c203784d90293518b059d40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/CensoredMat.mat using Guid(44664e4d6c203784d90293518b059d40) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3e02f959a2ea7ee0da5b944d1ccaec02') in 0.107088 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.001329 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/XOXOMat.mat
+  artifactKey: Guid(7bb167a0c5136ca4ca32aaeffaa62b6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/XOXOMat.mat using Guid(7bb167a0c5136ca4ca32aaeffaa62b6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '37cd4004f2d5ca8d89d1a5fdfb53fd02') in 0.106156 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.071272 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/CENSOREDTexture.png
+  artifactKey: Guid(1264399db2246924da3800588d51b5e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/CENSOREDTexture.png using Guid(1264399db2246924da3800588d51b5e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2550cafa4e01d89fa7b3e79f88837aa2') in 0.109132 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.103945 seconds.
+  path: Assets/_LockedShaderCache/poiyomi_Poiyomi Toon/92c8efbed69dfee2ac226aa19ec088fb/Poiyomi Toon.shader
+  artifactKey: Guid(b9daf5dc5c3a3726f91f098f7b985f6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_LockedShaderCache/poiyomi_Poiyomi Toon/92c8efbed69dfee2ac226aa19ec088fb/Poiyomi Toon.shader using Guid(b9daf5dc5c3a3726f91f098f7b985f6d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1f45882dfa5eef74c9cefe5f0c7f6c51') in 0.000327 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.049289 seconds.
+  path: Assets/_LockedShaderCache/poiyomi_Poiyomi Toon/08826350070f2a36c470bc9545710c92/Poiyomi Toon.shader
+  artifactKey: Guid(42c5138eed3fc800ca88dca2606b8e06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_LockedShaderCache/poiyomi_Poiyomi Toon/08826350070f2a36c470bc9545710c92/Poiyomi Toon.shader using Guid(42c5138eed3fc800ca88dca2606b8e06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7fbec5d6de9d8980d944ab5aedf5cad9') in 0.000345 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.090507 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/NUHUHTexture.png
+  artifactKey: Guid(7a2fe3ffaac2b2b4e86dbc301912b82a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/NUHUHTexture.png using Guid(7a2fe3ffaac2b2b4e86dbc301912b82a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bb7eeb2c483f1b7abd795e416ff29110') in 0.108792 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.033139 seconds.
+  path: Assets/VRCQuestToolsOutput/gingerbreadmanV1/Materials/gingerbreadv1_from_4a70014ceeeac9acb91f8f0e12ae0049.mat
+  artifactKey: Guid(41f3a5abea979a170b21713de84beef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRCQuestToolsOutput/gingerbreadmanV1/Materials/gingerbreadv1_from_4a70014ceeeac9acb91f8f0e12ae0049.mat using Guid(41f3a5abea979a170b21713de84beef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '014010035f5575a8ce2df6fa8df02a49') in 0.032338 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.074192 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/REDACTEDTexture.png
+  artifactKey: Guid(a76daccbe6a383e49996ae3cdcba290c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/REDACTEDTexture.png using Guid(a76daccbe6a383e49996ae3cdcba290c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c284f0acb3c1418bc1505768607dd195') in 0.107289 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.014800 seconds.
+  path: Assets/TextMesh Pro/Sprites/EmojiOne.png
+  artifactKey: Guid(dffef66376be4fa480fb02b19edbe903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Sprites/EmojiOne.png using Guid(dffef66376be4fa480fb02b19edbe903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ac27c2ffbf5e38e511258c0c3225be3d') in 0.025702 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.012471 seconds.
+  path: Assets/VRCQuestToolsOutput/gingerbreadmanV1/Materials/Gingerbread_from_86e2adebd92128074bcaec109f355465.mat
+  artifactKey: Guid(c84fd916c6d05a349b57ffd4d3a7f6b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/VRCQuestToolsOutput/gingerbreadmanV1/Materials/Gingerbread_from_86e2adebd92128074bcaec109f355465.mat using Guid(c84fd916c6d05a349b57ffd4d3a7f6b9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a65123c128ef0f7bf3793f288f46f93') in 0.020594 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.001157 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/KissMeMat.mat
+  artifactKey: Guid(774a569862341264d81308ab9ac26e7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/KissMeMat.mat using Guid(774a569862341264d81308ab9ac26e7c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed4ec5cf555d22517b11a78680626efc') in 0.105261 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.089116 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/XOXOTexture.png
+  artifactKey: Guid(0920ee86033a2f9488fbfa7b21fdcd67) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/XOXOTexture.png using Guid(0920ee86033a2f9488fbfa7b21fdcd67) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f00f7bbc4f0e657f9d3a2e1b020d2c78') in 0.118062 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.043662 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/RedactedMat.mat
+  artifactKey: Guid(62cdff7ee1d650f41967b9c4bd22be3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/RedactedMat.mat using Guid(62cdff7ee1d650f41967b9c4bd22be3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c137fa540ea5d7e9498e62f1faf522ce') in 0.105028 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.019490 seconds.
+  path: Assets/_LockedShaderCache/poiyomi_Poiyomi Toon/6b3633980ac4c769994b6f170e155671/Poiyomi Toon.shader
+  artifactKey: Guid(b64301cab1fb4985c81874041074e9eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_LockedShaderCache/poiyomi_Poiyomi Toon/6b3633980ac4c769994b6f170e155671/Poiyomi Toon.shader using Guid(b64301cab1fb4985c81874041074e9eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9c4c40f2ac7f7806723b196baee3c657') in 0.000277 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.053599 seconds.
+  path: Assets/!!MunchieCensorBar/Assets/Textures/IDONTTHINKSOTexture.png
+  artifactKey: Guid(e4bc89f49d74dbb408b6e1fec7c94352) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/Assets/Textures/IDONTTHINKSOTexture.png using Guid(e4bc89f49d74dbb408b6e1fec7c94352) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dd40580cd97ea9cc60c8c5a7543ce463') in 0.106320 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.032382 seconds.
+  path: Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+  artifactKey: Guid(e3265ab4bf004d28a9537516768c1c75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/TextMesh Pro/Fonts/LiberationSans.ttf using Guid(e3265ab4bf004d28a9537516768c1c75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ce64b593ab206e47e57ebe2b2ead4831') in 0.023359 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4

@@ -1,0 +1,174 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using JetBrains.Annotations;
+using UnityEngine;
+using VF.Actions;
+using VF.Builder;
+using VF.Feature.Base;
+using VF.Injector;
+using VF.Model;
+using VF.Utils;
+using VF.Utils.Controller;
+using Action = VF.Model.StateAction.Action;
+
+namespace VF.Service {
+    /** Turns VRCFury actions into clips */
+    [VFService]
+    [VFPrototypeScope]
+    internal class ActionClipService {
+        [VFAutowired] private readonly Func<VFGameObject> componentObject;
+
+        [VFAutowired] private readonly ClipFactoryService clipFactory;
+        [VFAutowired] [CanBeNull] private readonly ClipBuilderService clipBuilder;
+        [VFAutowired] [CanBeNull] private readonly ControllersService controllers;
+        [CanBeNull] private VFAvatarController fx => controllers?.GetFx();
+        [VFAutowired] private readonly VRCFuryInjector injector;
+
+        private ActionBuilder GetBuilder(Action action) {
+            var type = FeatureFinder.GetBuilderType(action.GetType());
+            if (type == null) throw new Exception($"Unknown action type {action.GetType().Name}");
+            return (ActionBuilder)injector.GetService(type);
+        }
+
+        public enum MotionTimeMode {
+            Auto,
+            Never,
+            Always
+        }
+
+        public VFMotion LoadState(string name, State state, MotionTimeMode motionTime = MotionTimeMode.Never) {
+            return LoadStateAdv(name, state, motionTime: motionTime).onClip;
+        }
+
+        public class BuiltAction {
+            public VFMotion onClip;
+            public bool useMotionTime;
+        }
+
+        internal static IList<Action> GetActiveActions([CanBeNull] State actionSet) {
+            if (actionSet == null) return new List<Action>();
+            return actionSet.actions.Where(action => {
+                if (action == null) throw new Exception("Action list contains a corrupt action");
+                if (action.desktopActive || action.androidActive) {
+                    var isDesktop = BuildTargetUtils.IsDesktop();
+                    if (!isDesktop && !action.androidActive) return false;
+                    if (isDesktop && !action.desktopActive) return false;
+                }
+                return true;
+            }).ToList();
+        }
+
+        public BuiltAction LoadStateAdv(
+            string name,
+            State state,
+            VFGameObject animObjectOverride = null,
+            MotionTimeMode motionTime = MotionTimeMode.Never,
+            bool debugMode = false,
+            (int first, int last) sliderNetworkCodes = default
+        ) {
+            var animObject = animObjectOverride ?? componentObject();
+
+            var outputMotions = GetActiveActions(state)
+                .Select(a => LoadAction(name, a, animObject, debugMode, sliderNetworkCodes))
+                .Where(motion => new AnimatorIterator.Clips().From(motion).Any(clip => clip.GetAllBindings().Count > 0))
+                .ToList();
+
+            bool useMotionTime;
+            if (motionTime == MotionTimeMode.Auto) {
+                useMotionTime = outputMotions.Any(clip => !clip.IsStatic());
+            } else if (motionTime == MotionTimeMode.Always) {
+                useMotionTime = true;
+            } else {
+                useMotionTime = false;
+            }
+            
+            var outputClips = outputMotions
+                .SelectMany(motion => new AnimatorIterator.Clips().From(motion))
+                .ToArray();
+
+            if (useMotionTime) {
+                foreach (var clip in outputClips) {
+                    if (clip.IsStatic()) {
+                        if (clipBuilder != null) {
+                            var motionClip = clipBuilder.MergeSingleFrameClips(
+                                (0, VFClip.Create()),
+                                (1, clip)
+                            );
+                            motionClip.UseLinearTangents();
+                            motionClip.name = clip.name;
+                            clip.Clear();
+                            clip.CopyFrom(motionClip);
+                        }
+                    }
+                    clip.SetLooping(false);
+                }
+            }
+
+            VFMotion output;
+            if (outputMotions.Any()) {
+                var dbt = VFBlendTreeDirect.Create(name);
+                foreach (var motion in outputMotions) {
+                    dbt.Add(motion);
+                }
+                output = dbt;
+            } else {
+                output = clipFactory.NewClip(name);
+            }
+
+            return new BuiltAction {
+                onClip = output,
+                useMotionTime = useMotionTime
+            };
+        }
+
+        private VFMotion LoadAction(
+            string name,
+            Action action,
+            VFGameObject animObject,
+            bool debugMode,
+            (int first, int last) sliderNetworkCodes
+        ) {
+            var builder = GetBuilder(action);
+
+            var methodInjector = new VRCFuryInjector();
+            methodInjector.Set(action);
+            methodInjector.Set(this);
+            methodInjector.Set("actionName", name);
+            methodInjector.Set("animObject", animObject);
+            methodInjector.Set("debugMode", debugMode);
+            methodInjector.Set("sliderNetworkCodes", sliderNetworkCodes);
+            var buildMethod = builder.GetType().VFMethod("Build");
+            var clip = (VFMotion)methodInjector.FillMethod(buildMethod, builder);
+
+            VFMotion output = clip;
+            if (fx != null && (action.localOnly || action.remoteOnly)) {
+                if (action.localOnly) {
+                    output = BlendtreeMath.GreaterThan(fx.IsLocal(), 0).create(output, null);
+                } else {
+                    output = BlendtreeMath.GreaterThan(fx.IsLocal(), 0).create(null, output);
+                }
+            }
+
+            return output;
+        }
+        
+        public VFClip BuildOff(State state) {
+            var animObject = componentObject();
+            var clip = VFClip.Create();
+
+            foreach (var action in GetActiveActions(state)) {
+                var builder = GetBuilder(action);
+                var buildMethod = builder.GetType().VFMethod("BuildOff");
+                if (buildMethod == null) continue;
+                var methodInjector = new VRCFuryInjector();
+                methodInjector.Set(action);
+                methodInjector.Set("animObject", animObject);
+                var c = (VFClip)methodInjector.FillMethod(buildMethod, builder);
+                clip.CopyFrom(c);
+            }
+
+            return clip;
+        }
+    }
+}

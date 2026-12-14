@@ -1,0 +1,794 @@
+Unity Editor version:    2022.3.22f1 (887be4894c44)
+Branch:                  2022.3/staging
+Build type:              Release
+Batch mode:              YES
+System name:             Linux
+Distro version:          #1 SMP PREEMPT_DYNAMIC Wed Nov 25 04:30:35 UTC 2026
+Kernel version:          7.3.5-ogc3.1.fc45.x86_64
+Architecture:            x86_64
+Available memory:        23932 MB
+Using pre-set license
+Pro License: YES
+
+(Unity:136246): Gtk-CRITICAL **: 19:50:54.165: gtk_window_set_default_icon: assertion 'GDK_IS_PIXBUF (icon)' failed
+
+(Unity:136246): GLib-GObject-CRITICAL **: 19:50:54.165: g_object_unref: assertion 'G_IS_OBJECT (object)' failed
+Desktop is 4920 x 2160 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+Unity
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+/run/media/1tb/unity/projects/ginger breadman
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+42185
+Successfully changed project path to: /run/media/1tb/unity/projects/ginger breadman
+/run/media/1tb/unity/projects/ginger breadman
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [139874369250880] Host "[IP] 192.168.10.124 [Port] 0 [Flags] 2 [Guid] 2259619383 [EditorId] 2259619383 [Version] 1048832 [Id] LinuxEditor(16,192.168.10.124) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [139874369250880] Host "[IP] 192.168.10.124 [Port] 0 [Flags] 2 [Guid] 2259619383 [EditorId] 2259619383 [Version] 1048832 [Id] LinuxEditor(16,192.168.10.124) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 16.54 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.26 ms.
+Initialize engine version: 2022.3.22f1 (887be4894c44)
+[Subsystems] Discovering subsystems at path /run/media/1tb/unity/2022.3.22f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /run/media/1tb/unity/projects/ginger breadman/Assets
+GLX Extensions: GLX_ARB_context_flush_control GLX_ARB_create_context GLX_ARB_create_context_no_error GLX_ARB_create_context_profile GLX_ARB_create_context_robustness GLX_ARB_fbconfig_float GLX_ARB_framebuffer_sRGB GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_buffer_age GLX_EXT_create_context_es2_profile GLX_EXT_create_context_es_profile GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_EXT_no_config_context GLX_EXT_swap_control GLX_EXT_swap_control_tear GLX_EXT_texture_from_pixmap GLX_EXT_visual_info GLX_EXT_visual_rating GLX_MESA_copy_sub_buffer GLX_MESA_gl_interop GLX_MESA_query_renderer GLX_MESA_swap_control GLX_OML_sync_control GLX_SGIS_multisample GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGIX_visual_select_group GLX_SGI_make_current_read GLX_SGI_video_sync 
+Renderer: AMD Radeon RX 6700 XT (radeonsi, navi22, ACO, DRM 3.64, 7.3.5-ogc3.1.fc45.x86_64)
+Vendor:   AMD
+Version:  4.6 (Core Profile) Mesa 26.3.1
+GLES:     0
+ GL_AMD_conservative_depth GL_AMD_depth_clamp_separate GL_AMD_draw_buffers_blend GL_AMD_framebuffer_multisample_advanced GL_AMD_gpu_shader_int64 GL_AMD_multi_draw_indirect GL_AMD_performance_monitor GL_AMD_pinned_memory GL_AMD_query_buffer_object GL_AMD_seamless_cubemap_per_texture GL_AMD_shader_stencil_export GL_AMD_shader_trinary_minmax GL_AMD_texture_texture4 GL_AMD_vertex_shader_layer GL_AMD_vertex_shader_viewport_index GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ARB_ES2_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_ES3_compatibility GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_conservative_depth GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_dist
+ance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_elements_base_vertex GL_ARB_draw_indirect GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragment_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_shader GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel
+_buffer_object GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoking_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_stencil_export GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_
+clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map_array GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_feedback_overflow_query GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex
+_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ATI_blend_equation_separate GL_ATI_meminfo GL_ATI_texture_float GL_ATI_texture_mirror_once GL_EXT_EGL_image_storage GL_EXT_EGL_image_storage_compression GL_EXT_EGL_sync GL_EXT_abgr GL_EXT_blend_equation_separate GL_EXT_debug_label GL_EXT_demote_to_helper_invocation GL_EXT_depth_bounds_test GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_mesh_shader GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_pixel_buffer_object GL_EXT_polygon_offset_clamp GL_EXT_provoking_vertex GL_EXT_semaphore GL_EXT_semaphore_fd GL_EXT_shader_clock GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shader_s
+amples_identical GL_EXT_texture_array GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture_integer GL_EXT_texture_mirror_clamp GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_snorm GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_IBM_multimode_draw_arrays GL_INTEL_blackhole_render GL_KHR_blend_equation_advanced GL_KHR_context_flush_control GL_KHR_debug GL_KHR_no_error GL_KHR_parallel_shader_compile GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_KHR_shader_subgroup GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_MESA_pack_invert GL_MESA_shader_integer_functions GL_MESA_texture_const_ba
+ndwidth GL_MESA_texture_signed_rgba GL_NVX_gpu_memory_info GL_NV_alpha_to_coverage_dither_control GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_copy_image GL_NV_depth_clamp GL_NV_packed_depth_stencil GL_NV_shader_atomic_int64 GL_NV_texture_barrier GL_NV_timeline_semaphore GL_OES_EGL_image GL_S3_s3tc
+OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle 292816832
+Initialize mono
+Mono path[0] = '/run/media/1tb/unity/2022.3.22f1/Editor/Data/Managed'
+Mono path[1] = '/run/media/1tb/unity/2022.3.22f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/run/media/1tb/unity/2022.3.22f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56246
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: /run/media/1tb/unity/2022.3.22f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0.024018 seconds.
+- Loaded All Assemblies, in  0.273 seconds
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+[usbmuxd] Start listen thread
+[usbmuxd] Listen thread started
+Native extension for iOS target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 229 ms
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.579 seconds
+Domain Reload Profiling: 851ms
+	BeginReloadAssembly (64ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (5ms)
+	initialDomainReloadingComplete (69ms)
+	LoadAllAssembliesAndSetupDomain (109ms)
+		LoadAssemblies (64ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (107ms)
+			TypeCache.Refresh (105ms)
+				TypeCache.ScanAssembly (95ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (579ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (533ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (401ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (87ms)
+			ProcessInitializeOnLoadMethodAttributes (40ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+Duplicate assembly 'System.Runtime.CompilerServices.Unsafe.dll' with different versions detected, using 'Packages/com.vrchat.base/Runtime/VRCSDK/Dependencies/Managed/System.Runtime.CompilerServices.Unsafe.dll, AssemblyName=System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Packages/nadena.dev.modular-avatar.resonite/Managed/System.Runtime.CompilerServices.Unsafe.dll, AssemblyName=System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.784 seconds
+Refreshing native plugins compatible for Editor in 7.12 ms, found 1 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+VTPException: Port 9002 is already in use. Ensure that you are only running one instance of Unity at a time, and that any other applications are not using port 9002
+  at VRC.SDKBase.Editor.VRChatTestProtocolSDKServer.ListenerLoop (System.Threading.CancellationToken cancellationToken) [0x00195] in <7fb887759c9749ffa346d8afb7b9fe3e>:0 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+Cysharp.Threading.Tasks.UniTaskScheduler:PublishUnobservedTaskException(Exception) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTaskScheduler.cs:90)
+VRC.SDKBase.Editor.<ListenerLoop>d__4:MoveNext()
+Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoid`1:Run() (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/CompilerServices/StateMachineRunner.cs:104)
+Cysharp.Threading.Tasks.Awaiter:Callback(Object) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTask.Threading.cs:218)
+System.Threading.QueueUserWorkItemCallback:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem()
+System.Threading.ThreadPoolWorkQueue:Dispatch()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback()
+
+(Filename: ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTaskScheduler.cs Line: 90)
+
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Found TMP Essential Resources in this Unity Project.
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BluUtilities.TMPAutoImporter:OnProjectLoadedInEditor () (at ./Packages/net.bluwizard.utilities/Editor/TMPAutoImporter.cs:31)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes () (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/net.bluwizard.utilities/Editor/TMPAutoImporter.cs Line: 31)
+
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  3.784 seconds
+Domain Reload Profiling: 4561ms
+	BeginReloadAssembly (99ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (5ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (613ms)
+		LoadAssemblies (374ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (288ms)
+			TypeCache.Refresh (250ms)
+				TypeCache.ScanAssembly (227ms)
+			ScanForSourceGeneratedMonoScriptInfo (30ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (3784ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (3606ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (79ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (528ms)
+			ProcessInitializeOnLoadMethodAttributes (2904ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
+Refreshing native plugins compatible for Editor in 7.49 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.06 ms.
+[WF][Version] VersionCheck Succeed, LatestVersion is 2026/11/01 (2.15.0)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:LogFormat (UnityEngine.LogType,string,object[])
+UnityEngine.Debug:LogFormat (string,object[])
+UnlitWF.WF_VersionCheck/<Execute>d__4:MoveNext () (at ./Packages/jp.whiteflare.unlitwf/Editor/Scripts/WF_VersionCheck.cs:93)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: ./Packages/jp.whiteflare.unlitwf/Editor/Scripts/WF_VersionCheck.cs Line: 93)
+
+Unloading 5873 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 253 unused Assets / (31.9 MB). Loaded Objects now: 6334.
+Memory consumption went from 426.0 MB to 394.0 MB.
+Total: 32.615981 ms (FindLiveObjects: 0.468538 ms CreateObjectMapping: 0.231455 ms MarkObjects: 9.940686 ms  DeleteObjects: 21.974532 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 232f87dd983dbecb2a4e21e08eb2cef8 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: 2f0ff77a95e0ac474e3e8eeba4e2f7cb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 143445.009610 seconds.
+  path: Packages/jp.lilxyzw.lilycalinventory/Prefabs/[General] Optimize.prefab
+  artifactKey: Guid(6fd10b399136fb54e9e26376c18c7f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/jp.lilxyzw.lilycalinventory/Prefabs/[General] Optimize.prefab using Guid(6fd10b399136fb54e9e26376c18c7f68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '29351fe5c47216c8f2a5a86dbe7fc382') in 0.017625 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000008 seconds.
+  path: Packages/jp.lilxyzw.lilycalinventory/Prefabs/[lilToon] Distance Fade.prefab
+  artifactKey: Guid(607a88b06a29d8445b32fe02b95c12e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/jp.lilxyzw.lilycalinventory/Prefabs/[lilToon] Distance Fade.prefab using Guid(607a88b06a29d8445b32fe02b95c12e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a599fc31eb445e635493f311c86da80') in 0.035610 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000005 seconds.
+  path: Packages/jp.lilxyzw.lilycalinventory/Prefabs/[lilToon] Fix Lighitng.prefab
+  artifactKey: Guid(868b7e2c985c5904a9bbe1beb37a5e9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/jp.lilxyzw.lilycalinventory/Prefabs/[lilToon] Fix Lighitng.prefab using Guid(868b7e2c985c5904a9bbe1beb37a5e9e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '89c86213d7feb86cdc436760bc82497a') in 0.002036 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.012220 seconds.
+  path: Packages/wholesomevr.sps-configurator/Assets/Actual Wholesome Lollipop.prefab
+  artifactKey: Guid(a3fc9f1463cb15d47bae5689b8e3939e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/wholesomevr.sps-configurator/Assets/Actual Wholesome Lollipop.prefab using Guid(a3fc9f1463cb15d47bae5689b8e3939e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '163ff957b241789311bf08f5ea55aef1') in 0.386012 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes - Eye.prefab
+  artifactKey: Guid(cc6bf64e20c1e40438bc6112d38ef816) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes - Eye.prefab using Guid(cc6bf64e20c1e40438bc6112d38ef816) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ff794560120c394e4a6073adb90717b5') in 1.955910 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 152
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioReactiveObject.prefab
+  artifactKey: Guid(6eb5909c09ac7474a899847b7c53268d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioReactiveObject.prefab using Guid(6eb5909c09ac7474a899847b7c53268d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6a5fe5720ed68597646f0573a7b279f8') in 0.001511 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000008 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioLinkAvatar.prefab
+  artifactKey: Guid(6e8e0ee5a3655884ea49447ae9e6e665) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioLinkAvatar.prefab using Guid(6e8e0ee5a3655884ea49447ae9e6e665) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2abb84d1b486deb7f050ea303a8bcae4') in 0.121709 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000007 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioReactiveSurfaceArray.prefab
+  artifactKey: Guid(e7f3de546329005449494e031d30be54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioReactiveSurfaceArray.prefab using Guid(e7f3de546329005449494e031d30be54) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '738a9aa7b5f6f9ed48ec8baa4c011f98') in 0.001011 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Packages/nadena.dev.modular-avatar/Samples/Fingerpen.prefab
+  artifactKey: Guid(948442a266f4a6e40914563a017f88ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/nadena.dev.modular-avatar/Samples/Fingerpen.prefab using Guid(948442a266f4a6e40914563a017f88ac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d57df849ab4ce399c31c0751f715ba3') in 0.129549 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 44
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Packages/jp.whiteflare.unlitwf/Examples/UnToon_CornelBox/Others/Baked_2a7s_2ero_B/Baked_2a7s_2ero_B.prefab
+  artifactKey: Guid(6896b38c84e33a64386ae89e80576a58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/jp.whiteflare.unlitwf/Examples/UnToon_CornelBox/Others/Baked_2a7s_2ero_B/Baked_2a7s_2ero_B.prefab using Guid(6896b38c84e33a64386ae89e80576a58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3da6455a568af9bf2ad2e3f1ad864477') in 0.086427 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioLinkController.prefab
+  artifactKey: Guid(1115f50b99de93c479d417894fe2e931) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioLinkController.prefab using Guid(1115f50b99de93c479d417894fe2e931) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '03ab90b0f033277304c14c7ed5985351') in 1.126993 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 350
+========================================================================
+Received Import Request.
+  Time since last request: 0.004104 seconds.
+  path: Packages/vrchat.blackstartx.gesture-manager/Resources/Vrc3/Meshes/CullingDiamond.prefab
+  artifactKey: Guid(635ef5905e692a2429061da170ea72c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/vrchat.blackstartx.gesture-manager/Resources/Vrc3/Meshes/CullingDiamond.prefab using Guid(635ef5905e692a2429061da170ea72c3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'af6b56e9ccb0da0c9bb9408b592d6411') in 0.837616 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Packages/adjerry91.vrcft.templates/Icons/FaceTrackingIcon1.prefab
+  artifactKey: Guid(c8856026f38f82c4ca8ff7f25f85358e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Icons/FaceTrackingIcon1.prefab using Guid(c8856026f38f82c4ca8ff7f25f85358e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '605b09d76f093974a11674d3be3abd06') in 0.022856 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioLink.prefab
+  artifactKey: Guid(8c1f201f848804f42aa401d0647f8902) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioLink.prefab using Guid(8c1f201f848804f42aa401d0647f8902) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1d506e66551f20ba0302155d630ace3d') in 0.023910 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 13
+========================================================================
+Received Import Request.
+  Time since last request: 0.000006 seconds.
+  path: Packages/com.poiyomi.toon/_PoiyomiShaders/Prefabs/DepthGet.prefab
+  artifactKey: Guid(23c61f8f4d0a87243a36c937bd3e1393) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.poiyomi.toon/_PoiyomiShaders/Prefabs/DepthGet.prefab using Guid(23c61f8f4d0a87243a36c937bd3e1393) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b258b0f8b76b79db8faf58ecba9f33b1') in 0.000965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioReactiveSurface.prefab
+  artifactKey: Guid(a4a202fa1fe3e8545b997989851c9002) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioReactiveSurface.prefab using Guid(a4a202fa1fe3e8545b997989851c9002) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eb711272765a00f9eb4c010df0b43f4a') in 0.284593 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Packages/adjerry91.vrcft.templates/Prefabs/Sub/Disable Hand Gestures.prefab
+  artifactKey: Guid(735f9d8e50f3ad240a34c9cc5290d183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Prefabs/Sub/Disable Hand Gestures.prefab using Guid(735f9d8e50f3ad240a34c9cc5290d183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '814db713003893e7f776ef1da858f7f3') in 0.139753 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Packages/jp.whiteflare.unlitwf/Examples/UnToon_CornelBox/Others/Baked_2a7s_2ero_A/Baked_2a7s_2ero_A.prefab
+  artifactKey: Guid(1ac61425940300f469d90aec6f7ed43b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/jp.whiteflare.unlitwf/Examples/UnToon_CornelBox/Others/Baked_2a7s_2ero_A/Baked_2a7s_2ero_A.prefab using Guid(1ac61425940300f469d90aec6f7ed43b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4bf19c6ca530b707f9530e7dfecc75e') in 0.036669 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Packages/nadena.dev.modular-avatar/Samples/ClapSample.prefab
+  artifactKey: Guid(7f34a89de0b50cf448c13266f36fe68f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/nadena.dev.modular-avatar/Samples/ClapSample.prefab using Guid(7f34a89de0b50cf448c13266f36fe68f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'af79041c0567ef2b5afd721531c7df8d') in 0.061879 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 57
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/!!MunchieCensorBar/!Prefabs/CensorBarControllermute 1.prefab
+  artifactKey: Guid(c9913dae8955734c18ddd8c5c17fb353) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/!!MunchieCensorBar/!Prefabs/CensorBarControllermute 1.prefab using Guid(c9913dae8955734c18ddd8c5c17fb353) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '433ea5e8e1099d6ffe2dafc0b9c6dac0') in 0.255307 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 25
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/Standalone/AudioLinkControllerV0-Standalone.prefab
+  artifactKey: Guid(e7c04a1fd89adb349a94ca034e2dc6de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/Standalone/AudioLinkControllerV0-Standalone.prefab using Guid(e7c04a1fd89adb349a94ca034e2dc6de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c389df39d018e210371c924d0b338c85') in 0.684609 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 556
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes - Eyebrow.prefab
+  artifactKey: Guid(216037e8ee4a153428f52a440e028b91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes - Eyebrow.prefab using Guid(216037e8ee4a153428f52a440e028b91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ca99a9feb25e0ec39b3b6de2f186971b') in 0.820470 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 119
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/AudioReactiveLight.prefab
+  artifactKey: Guid(a8d95ffbd8dc8cf458d83d53be54c6e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/AudioReactiveLight.prefab using Guid(a8d95ffbd8dc8cf458d83d53be54c6e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cf6fdbec8af358e2ae8fd4ab4b08c981') in 0.001276 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Packages/vrchat.blackstartx.gesture-manager/GestureManager.prefab
+  artifactKey: Guid(2cd7c2d73a12a214b930125a1ca4ed33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/vrchat.blackstartx.gesture-manager/GestureManager.prefab using Guid(2cd7c2d73a12a214b930125a1ca4ed33) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5b7b895179592f8723c00dcf441df9d3') in 0.001745 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/CVRAudioLinkController.prefab
+  artifactKey: Guid(ed3724725fe119b4899c6398ed867b85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/CVRAudioLinkController.prefab using Guid(ed3724725fe119b4899c6398ed867b85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b9b6d2a0879278731668dcece50896f7') in 0.044226 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 620
+========================================================================
+Received Import Request.
+  Time since last request: 0.000007 seconds.
+  path: Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/Face Tracking Menu.prefab
+  artifactKey: Guid(78d77f3290eb8214b8c550c0fbd0d4e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/Face Tracking Menu.prefab using Guid(78d77f3290eb8214b8c550c0fbd0d4e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '06fec0ccef4245481664464dcd81fd30') in 0.057594 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000206 seconds.
+  path: Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes - Tongue.prefab
+  artifactKey: Guid(7ce9bf0d563d9384a82e28af6d0d10b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes - Tongue.prefab using Guid(7ce9bf0d563d9384a82e28af6d0d10b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e81ad467862199a8d70855dfac9d0f39') in 0.395388 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Packages/com.llealloo.audiolink/Runtime/Standalone/AudioLinkController-Standalone.prefab
+  artifactKey: Guid(d62cf0a58ab8396488bcb184053182b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.llealloo.audiolink/Runtime/Standalone/AudioLinkController-Standalone.prefab using Guid(d62cf0a58ab8396488bcb184053182b6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3c7824d39024306ec3b5006119d6f8a8') in 0.222734 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 314
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Packages/net.bluwizard.dynfloor/Dynamic VRC Floor.prefab
+  artifactKey: Guid(b4d62de2cf5a8c748a002e2409e9239a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/net.bluwizard.dynfloor/Dynamic VRC Floor.prefab using Guid(b4d62de2cf5a8c748a002e2409e9239a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '22887a2c76d49f80fc4857670e3e72b3') in 0.016095 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000007 seconds.
+  path: Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes.prefab
+  artifactKey: Guid(9de42220ef3f6dd4eabd1c11b3587174) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/adjerry91.vrcft.templates/Legacy/Advance/Breakout/ARkit Blendshapes.prefab using Guid(9de42220ef3f6dd4eabd1c11b3587174) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '261884edfb600d11032a34ecf8408728') in 5.991875 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 831
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[VTP] Stopping VTP service...
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:Log (object,UnityEngine.Object)
+VRC.Core.Logger:Log (string,string,UnityEngine.Object)
+VRC.SDKBase.Editor.VRChatTestProtocolSDKServer:StopService ()
+UnityEditor.AssemblyReloadEvents:OnBeforeAssemblyReload () (at /home/bokken/build/output/unity/unity/Editor/Mono/AssemblyReloadEvents.cs:27)
+
+(Filename: /home/bokken/build/output/unity/unity/Editor/Mono/AssemblyReloadEvents.cs Line: 27)
+
+Duplicate assembly 'System.Runtime.CompilerServices.Unsafe.dll' with different versions detected, using 'Packages/com.vrchat.base/Runtime/VRCSDK/Dependencies/Managed/System.Runtime.CompilerServices.Unsafe.dll, AssemblyName=System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a' and ignoring 'Packages/nadena.dev.modular-avatar.resonite/Managed/System.Runtime.CompilerServices.Unsafe.dll, AssemblyName=System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a'.Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.729 seconds
+Refreshing native plugins compatible for Editor in 10.06 ms, found 1 plugins.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WebGL target not found
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+VTPException: Port 9002 is already in use. Ensure that you are only running one instance of Unity at a time, and that any other applications are not using port 9002
+  at VRC.SDKBase.Editor.VRChatTestProtocolSDKServer.ListenerLoop (System.Threading.CancellationToken cancellationToken) [0x00195] in <7fb887759c9749ffa346d8afb7b9fe3e>:0 
+UnityEngine.DebugLogHandler:Internal_LogException(Exception, Object)
+UnityEngine.DebugLogHandler:LogException(Exception, Object)
+UnityEngine.Logger:LogException(Exception, Object)
+UnityEngine.Debug:LogException(Exception)
+Cysharp.Threading.Tasks.UniTaskScheduler:PublishUnobservedTaskException(Exception) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTaskScheduler.cs:90)
+VRC.SDKBase.Editor.<ListenerLoop>d__4:MoveNext()
+Cysharp.Threading.Tasks.CompilerServices.AsyncUniTaskVoid`1:Run() (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/CompilerServices/StateMachineRunner.cs:104)
+Cysharp.Threading.Tasks.Awaiter:Callback(Object) (at ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTask.Threading.cs:218)
+System.Threading.QueueUserWorkItemCallback:System.Threading.IThreadPoolWorkItem.ExecuteWorkItem()
+System.Threading.ThreadPoolWorkQueue:Dispatch()
+System.Threading._ThreadPoolWaitCallback:PerformWaitCallback()
+
+(Filename: ./Packages/com.vrchat.base/Runtime/VRCSDK/Plugins/UniTask/Runtime/UniTaskScheduler.cs Line: 90)
+
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[lilToon] Switch  to BRP
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+lilToon.lilStartup:lilStartupMethod () (at ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs:55)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes () (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs Line: 55)
+
+[lilToon] Switch  to OpenGLCore
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+lilToon.lilStartup:lilStartupMethod () (at ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs:61)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes () (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs Line: 61)
+
+[lilToon] Switch LTCGI
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+lilToon.lilStartup:lilStartupMethod () (at ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs:67)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes () (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs Line: 67)
+
+ArgumentNullException: Value cannot be null.
+Parameter name: path
+  at System.IO.Directory.CreateDirectory (System.String path) [0x00003] in <c3c5b887e5d443c09cc543e880304c86>:0 
+  at VRC.SDKBase.Editor.VRCPackageSettings.EnsurePathExists () [0x0000b] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:62 
+  at VRC.SDKBase.Editor.VRCPackageSettings.Load () [0x00000] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:67 
+  at VRC.SDKBase.Editor.VRCPackageSettings.Create () [0x00005] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:36 
+  at VRC.SDKBase.Editor.VRCPackageSettings.get_Instance () [0x00007] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:26 
+  at VRC.SDKBase.Editor.ProtectVPMPackages.OnWillSaveAssets (System.String[] paths) [0x00000] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/ProtectVPMPackages.cs:12 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c3c5b887e5d443c09cc543e880304c86>:0 
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <c3c5b887e5d443c09cc543e880304c86>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <c3c5b887e5d443c09cc543e880304c86>:0 
+  at UnityEditor.AssetModificationProcessorInternal.OnWillSaveAssets (System.String[] assets, System.String[]& assetsThatShouldBeSaved, System.String[]& assetsThatShouldBeReverted, System.Boolean explicitlySaveAsset) [0x000ea] in /home/bokken/build/output/unity/unity/Editor/Mono/AssetModificationProcessor.cs:165 
+UnityEditor.AssetDatabase:SaveAssets()
+lilToonSetting:TurnOffAllShaderSetting(lilToonSetting&) (at ./Packages/jp.lilxyzw.liltoon/Editor/lilToonSetting.cs:374)
+lilToon.lilStartup:lilStartupMethod() (at ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs:81)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs Line: 62)
+
+ArgumentNullException: Value cannot be null.
+Parameter name: path
+  at System.IO.Directory.CreateDirectory (System.String path) [0x00003] in <c3c5b887e5d443c09cc543e880304c86>:0 
+  at VRC.SDKBase.Editor.VRCPackageSettings.EnsurePathExists () [0x0000b] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:62 
+  at VRC.SDKBase.Editor.VRCPackageSettings.Load () [0x00000] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:67 
+  at VRC.SDKBase.Editor.VRCPackageSettings.Create () [0x00005] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:36 
+  at VRC.SDKBase.Editor.VRCPackageSettings.get_Instance () [0x00007] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs:26 
+  at VRC.SDKBase.Editor.ProtectVPMPackages.OnWillSaveAssets (System.String[] paths) [0x00000] in ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/ProtectVPMPackages.cs:12 
+  at (wrapper managed-to-native) System.Reflection.RuntimeMethodInfo.InternalInvoke(System.Reflection.RuntimeMethodInfo,object,object[],System.Exception&)
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x0006a] in <c3c5b887e5d443c09cc543e880304c86>:0 
+Rethrow as TargetInvocationException: Exception has been thrown by the target of an invocation.
+  at System.Reflection.RuntimeMethodInfo.Invoke (System.Object obj, System.Reflection.BindingFlags invokeAttr, System.Reflection.Binder binder, System.Object[] parameters, System.Globalization.CultureInfo culture) [0x00083] in <c3c5b887e5d443c09cc543e880304c86>:0 
+  at System.Reflection.MethodBase.Invoke (System.Object obj, System.Object[] parameters) [0x00000] in <c3c5b887e5d443c09cc543e880304c86>:0 
+  at UnityEditor.AssetModificationProcessorInternal.OnWillSaveAssets (System.String[] assets, System.String[]& assetsThatShouldBeSaved, System.String[]& assetsThatShouldBeReverted, System.Boolean explicitlySaveAsset) [0x000ea] in /home/bokken/build/output/unity/unity/Editor/Mono/AssetModificationProcessor.cs:165 
+UnityEditor.AssetDatabase:SaveAssets()
+lilToonSetting:ApplyShaderSetting(lilToonSetting, String) (at ./Packages/jp.lilxyzw.liltoon/Editor/lilToonSetting.cs:504)
+lilToon.lilStartup:lilStartupMethod() (at ./Packages/jp.lilxyzw.liltoon/Editor/lilStartup.cs:86)
+System.Reflection.RuntimeMethodInfo:InternalInvoke(RuntimeMethodInfo, Object, Object[], Exception&)
+System.Reflection.RuntimeMethodInfo:Invoke(Object, BindingFlags, Binder, Object[], CultureInfo)
+System.Reflection.MethodBase:Invoke(Object, Object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes() (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/com.vrchat.base/Editor/VRCSDK/Dependencies/VRChat/VRCPackageSettings.cs Line: 62)
+
+Found TMP Essential Resources in this Unity Project.
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+BluUtilities.TMPAutoImporter:OnProjectLoadedInEditor () (at ./Packages/net.bluwizard.utilities/Editor/TMPAutoImporter.cs:31)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadMethodAttributes () (at /home/bokken/build/output/unity/unity/Editor/Mono/EditorAssemblies.cs:145)
+
+(Filename: ./Packages/net.bluwizard.utilities/Editor/TMPAutoImporter.cs Line: 31)
+
+Mono: successfully reloaded assembly
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] UpmClient::Send -- Unable to send message (not connected to UPM process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+- Finished resetting the current domain, in  8.722 seconds
+Domain Reload Profiling: 9444ms
+	BeginReloadAssembly (265ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (92ms)
+	RebuildCommonClasses (25ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (39ms)
+	LoadAllAssembliesAndSetupDomain (387ms)
+		LoadAssemblies (416ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (32ms)
+			TypeCache.Refresh (19ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (8722ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (8187ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (91ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (82ms)
+			ProcessInitializeOnLoadAttributes (523ms)
+			ProcessInitializeOnLoadMethodAttributes (7476ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 7.36 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.06 ms.
+Release of invalid GC handle. The handle is from a previous domain. The release operation is skipped.
+Release of invalid GC handle native callstack: 
+ #0 GetStacktrace(int)
+ #1 ScriptingGCHandle::Release() const
+ #2 ScriptingGCHandle::ReleaseAndClear()
+ #3 Coroutine::CleanupCoroutine(void*)
+ #4 Coroutine::CleanupCoroutine(void*)
+ #5 AsyncOperation::InvokeCoroutine()
+ #6 UnityWebRequestAsyncOperation::InvokeCoroutine()
+ #7 UnityWebRequestProto<UnityWebRequestTransport, AtomicRefCounter, RedirectHelper, ResponseHelper, DownloadHandler, UploadHandler, CertificateHandler, HeaderHelper, AsyncOperation>::Job_InvokeCoroutine(AsyncOperation*)
+ #8 BackgroundJobQueue::ExecuteMainThreadJobs()
+ #9 PreloadManager::WaitForAllAsyncOperationsToComplete()
+ #10 UnloadUnusedAssetsImmediate(bool, bool)
+ #11 core::mutable_function<void ()>::DispatchT<IOService::PostHelper<AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4>(AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4&&, IOService::WrapCallableInFunctionTag)::{lambda()#1}>::Dispatch()
+ #12 asio::detail::completion_handler<core::mutable_function<void ()>, asio::io_context::basic_executor_type<std::allocator<void>, 0u> >::do_complete(void*, asio::detail::scheduler_operation*, std::error_code const&, unsigned long)
+ #13 asio::detail::scheduler::do_run_one(asio::detail::conditionally_enabled_mutex::scoped_lock&, asio::detail::scheduler_thread_info&, std::error_code const&)
+ #14 asio::detail::scheduler::run(std::error_code&)
+ #15 asio::io_context::run()
+ #16 IOService::Run(bool)
+ #17 AssetImportWorkerClient::Run()
+ #18 RunAssetImporterV2()
+ #19 Application::InitializeProject()
+ #20 InitializeUnity(void*)
+ #21 g_main_context_add_poll
+ #22 g_source_add_unix_fd
+ #23 g_main_context_invoke
+ #24 g_main_loop_run
+ #25 gtk_main
+ #26 main
+ #27 __libc_start_call_main
+ #28 __libc_start_main
+ #29 _start
+Release of invalid GC handle. The handle is from a previous domain. The release operation is skipped.
+Unloading 5655 Unused Serialized files (Serialized files now loaded: 0)
+Release of invalid GC handle native callstack: 
+ #0 GetStacktrace(int)
+ #1 ScriptingGCHandle::Release() const
+ #2 ScriptingGCHandle::ReleaseAndClear()
+ #3 Coroutine::CleanupCoroutine(void*)
+ #4 AsyncOperation::InvokeCoroutine()
+ #5 UnityWebRequestAsyncOperation::InvokeCoroutine()
+ #6 UnityWebRequestProto<UnityWebRequestTransport, AtomicRefCounter, RedirectHelper, ResponseHelper, DownloadHandler, UploadHandler, CertificateHandler, HeaderHelper, AsyncOperation>::Job_InvokeCoroutine(AsyncOperation*)
+ #7 BackgroundJobQueue::ExecuteMainThreadJobs()
+ #8 PreloadManager::WaitForAllAsyncOperationsToComplete()
+ #9 UnloadUnusedAssetsImmediate(bool, bool)
+ #10 core::mutable_function<void ()>::DispatchT<IOService::PostHelper<AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4>(AssetImportWorkerClient::HandleMessage(PrepareMessage const&)::$_4&&, IOService::WrapCallableInFunctionTag)::{lambda()#1}>::Dispatch()
+ #11 asio::detail::completion_handler<core::mutable_function<void ()>, asio::io_context::basic_executor_type<std::allocator<void>, 0u> >::do_complete(void*, asio::detail::scheduler_operation*, std::error_code const&, unsigned long)
+ #12 asio::detail::scheduler::do_run_one(asio::detail::conditionally_enabled_mutex::scoped_lock&, asio::detail::scheduler_thread_info&, std::error_code const&)
+ #13 asio::detail::scheduler::run(std::error_code&)
+ #14 asio::io_context::run()
+ #15 IOService::Run(bool)
+ #16 AssetImportWorkerClient::Run()
+ #17 RunAssetImporterV2()
+ #18 Application::InitializeProject()
+ #19 InitializeUnity(void*)
+ #20 g_main_context_add_poll
+ #21 g_source_add_unix_fd
+ #22 g_main_context_invoke
+ #23 g_main_loop_run
+ #24 gtk_main
+ #25 main
+ #26 __libc_start_call_main
+ #27 __libc_start_main
+ #28 _start
+[WF][Version] VersionCheck Succeed, LatestVersion is 2026/11/01 (2.15.0)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:37)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:LogFormat (UnityEngine.LogType,string,object[])
+UnityEngine.Debug:LogFormat (string,object[])
+UnlitWF.WF_VersionCheck/<Execute>d__4:MoveNext () (at ./Packages/jp.whiteflare.unlitwf/Editor/Scripts/WF_VersionCheck.cs:93)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: ./Packages/jp.whiteflare.unlitwf/Editor/Scripts/WF_VersionCheck.cs Line: 93)
+
+Unloading 277 unused Assets / (32.4 MB). Loaded Objects now: 7764.
+Memory consumption went from 395.4 MB to 363.1 MB.
+Total: 21.581832 ms (FindLiveObjects: 0.520738 ms CreateObjectMapping: 0.143537 ms MarkObjects: 7.865004 ms  DeleteObjects: 13.051743 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 232f87dd983dbecb2a4e21e08eb2cef8 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: 2f0ff77a95e0ac474e3e8eeba4e2f7cb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 7.79 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.06 ms.
+Unloading 122 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 122 unused Assets / (31.9 MB). Loaded Objects now: 7764.
+Memory consumption went from 306.3 MB to 274.4 MB.
+Total: 21.617501 ms (FindLiveObjects: 0.613046 ms CreateObjectMapping: 0.142616 ms MarkObjects: 7.498314 ms  DeleteObjects: 13.362825 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:CustomObjectIndexerAttribute: 232f87dd983dbecb2a4e21e08eb2cef8 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: 2f0ff77a95e0ac474e3e8eeba4e2f7cb -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 

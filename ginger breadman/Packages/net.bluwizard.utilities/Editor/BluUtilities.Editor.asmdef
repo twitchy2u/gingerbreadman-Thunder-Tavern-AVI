@@ -1,0 +1,18 @@
+{
+    "name": "BluUtilities.Editor",
+    "rootNamespace": "BluWizard.Utilities",
+    "references": [
+        "GUID:20f11baefc80dd14fa04bb4a6356c567"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

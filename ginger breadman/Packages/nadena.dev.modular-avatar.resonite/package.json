@@ -1,0 +1,13 @@
+{
+  "name": "nadena.dev.modular-avatar.resonite",
+  "displayName": "Modular Avatar - Resonite support",
+  "version": "0.0.49",
+  "unity": "2022.3",
+  "description": "",
+  "dependencies": {},
+  "license": "MIT",
+  "vpmDependencies": {
+    "nadena.dev.ndmf": ">=1.8.0-beta.4 <2.0.0-a",
+    "nadena.dev.modular-avatar": ">=1.13.0-beta.0 <2.0.0-a"
+  }
+}

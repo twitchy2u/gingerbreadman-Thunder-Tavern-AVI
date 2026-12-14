@@ -1,0 +1,834 @@
+#if UNITY_EDITOR
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.UIElements;
+
+namespace VAP.Editor {
+    internal static class VAPUI {
+        internal const float Line = 18f;
+        internal const float Indent = 3f;
+
+        static bool Pro => EditorGUIUtility.isProSkin;
+
+        internal static Color Separator => Pro ? new Color(1f, 1f, 1f, 0.12f) : new Color(0f, 0f, 0f, 0.15f);
+        internal static Color Shade => Pro ? new Color(1f, 1f, 1f, 0.04f) : new Color(0f, 0f, 0f, 0.05f);
+        internal static Color Selected => Pro ? new Color(0.27f, 0.38f, 0.49f) : new Color(0.55f, 0.7f, 0.86f);
+        internal static Texture EyeIcon => EditorGUIUtility.IconContent(Pro ? "d_scenevis_visible_hover" : "scenevis_visible_hover").image;
+        internal static Color Stripe => Pro ? new Color(1f, 1f, 1f, 0.04f) : new Color(0f, 0f, 0f, 0.04f);
+
+        internal static VisualElement Row(params VisualElement[] children) {
+            var row = new VisualElement { style = { flexDirection = FlexDirection.Row, alignItems = Align.Center } };
+            foreach (var child in children) {
+                row.Add(child);
+            }
+            return row;
+        }
+
+        internal static VisualElement Grow(VisualElement element, float grow = 1f) {
+            element.style.flexGrow = grow;
+            element.style.flexShrink = 1f;
+            element.style.flexBasis = 0f;
+            element.style.minWidth = 0f;
+            return element;
+        }
+
+        internal static Label Text(string text, bool bold = false) {
+            var label = new Label(text) { style = { unityTextAlign = TextAnchor.MiddleLeft, marginRight = 4f, paddingLeft = 0f } };
+            if (bold) {
+                label.style.unityFontStyleAndWeight = FontStyle.Bold;
+            }
+            return label;
+        }
+
+        internal static T Inline<T>(T field) where T : VisualElement {
+            field.style.marginTop = field.style.marginBottom = 0f;
+            field.style.height = Line;
+            return field;
+        }
+
+        internal static VisualElement Section(VisualElement root, string text, string tooltip = null) {
+            root.Add(new Label(text) { tooltip = tooltip, style = { unityFontStyleAndWeight = FontStyle.Bold, marginTop = root.childCount > 0 ? 8f : 0f } });
+            var body = new VisualElement { style = { marginLeft = Indent, marginRight = 6f } };
+            root.Add(body);
+            return body;
+        }
+
+        internal static readonly Color ErrorBorder = new Color32(200, 40, 40, 255);
+
+        internal static VisualElement ErrorBox(string text) {
+            var box = new VisualElement();
+            var style = box.style;
+            style.paddingLeft = style.paddingRight = 6f;
+            style.paddingTop = style.paddingBottom = 4f;
+            style.borderTopWidth = style.borderBottomWidth = style.borderLeftWidth = style.borderRightWidth = 2f;
+            style.borderTopColor = style.borderBottomColor = style.borderLeftColor = style.borderRightColor = ErrorBorder;
+            style.borderTopLeftRadius = style.borderTopRightRadius = style.borderBottomLeftRadius = style.borderBottomRightRadius = 4f;
+            var label = new Label(text);
+            label.style.whiteSpace = WhiteSpace.Normal;
+            box.Add(label);
+            return box;
+        }
+
+        internal static VisualElement Space(float height = 8f) => new VisualElement { style = { height = height, flexShrink = 0f } };
+
+        internal static T Box<T>(T box, float padding = 2f) where T : VisualElement {
+            box.AddToClassList("unity-help-box");
+            box.style.flexDirection = FlexDirection.Column;
+            box.style.alignItems = Align.Stretch;
+            box.style.paddingLeft = box.style.paddingRight = padding;
+            box.style.paddingTop = box.style.paddingBottom = padding;
+            return box;
+        }
+
+        internal static VisualElement Box() => Box(new VisualElement());
+
+        internal static VisualElement Header(string title, VisualElement right = null) {
+            var row = Row(Grow(Text(title, true)));
+            row.style.height = Line + 2f;
+            row.style.marginTop = 2f;
+            if (right != null) {
+                row.Add(right);
+            }
+            return row;
+        }
+
+        internal static VisualElement TableRow(string[] cells, float[] widths, bool header, bool shaded, bool selectable, bool renamed) {
+            var row = Row();
+            row.style.height = Line;
+            row.style.paddingLeft = row.style.paddingRight = 2f;
+            if (shaded) {
+                row.style.backgroundColor = Shade;
+            }
+            for (int index = 0; index < cells.Length; index++) {
+                var cell = Grow(Row(), widths[index]);
+                cell.style.marginRight = 4f;
+                cell.style.overflow = Overflow.Hidden;
+                if (index == 0 && renamed) {
+                    cell.Add(new Image { image = EditorGUIUtility.IconContent("console.warnicon.sml").image, style = { width = 16f, height = 16f, flexShrink = 0f, marginRight = 2f } });
+                }
+                if (index == 0 && selectable && !header) {
+                    var field = new TextField { value = cells[index], isReadOnly = true };
+                    field.style.flexGrow = 1f;
+                    field.style.marginLeft = field.style.marginRight = 0f;
+                    var input = field.Q(className: TextField.inputUssClassName);
+                    if (input != null) {
+                        input.style.backgroundColor = Color.clear;
+                        input.style.borderTopWidth = input.style.borderBottomWidth = input.style.borderLeftWidth = input.style.borderRightWidth = 0f;
+                        input.style.paddingLeft = 0f;
+                    }
+                    cell.Add(field);
+                } else {
+                    var label = Text(cells[index], header);
+                    if (header) {
+                        label.style.fontSize = 10f;
+                    }
+                    cell.Add(label);
+                }
+                row.Add(cell);
+            }
+            return row;
+        }
+
+        internal static VisualElement Table(string[] headers, float[] widths, IEnumerable<(string[] cells, bool renamed)> rows, bool selectable) {
+            var box = Box();
+            box.Add(TableRow(headers, widths, true, false, false, false));
+            box.Add(new VisualElement { style = { height = 1f, backgroundColor = Separator, marginBottom = 1f } });
+            int index = 0;
+            foreach (var (cells, renamed) in rows) {
+                box.Add(TableRow(cells, widths, false, index++ % 2 == 1, selectable, renamed));
+            }
+            return box;
+        }
+
+        internal static Button MiniButton(string text, Action click, float width = 20f) {
+            var button = new Button(click) { text = text };
+            button.style.width = width;
+            button.style.height = Line;
+            button.style.marginLeft = button.style.marginRight = 0f;
+            button.style.paddingLeft = button.style.paddingRight = 0f;
+            button.style.flexShrink = 0f;
+            return button;
+        }
+
+        internal static Color LinkColor => EditorGUIUtility.isProSkin ? new Color(0.3f, 0.7f, 1f) : new Color(0.1f, 0.45f, 0.9f);
+
+        internal static Button LinkButton(Action click) {
+            var button = new Button(click);
+            button.style.width = 18f;
+            button.style.height = Line;
+            button.style.backgroundColor = Color.clear;
+            button.style.borderTopWidth = button.style.borderBottomWidth = button.style.borderLeftWidth = button.style.borderRightWidth = 0f;
+            button.style.paddingLeft = button.style.paddingRight = button.style.paddingTop = button.style.paddingBottom = 0f;
+            button.style.marginLeft = button.style.marginRight = button.style.marginTop = button.style.marginBottom = 0f;
+            var icon = new VisualElement { name = "link-icon", pickingMode = PickingMode.Ignore, style = { position = Position.Absolute, left = 0f, top = 0f, right = 0f, bottom = 0f } };
+            icon.generateVisualContent += DrawLink;
+            button.Add(icon);
+            button.RegisterCallback<PointerDownEvent>(pointerDown => pointerDown.StopPropagation());
+            button.RegisterCallback<MouseDownEvent>(mouseDown => mouseDown.StopPropagation());
+            return button;
+        }
+
+        static void DrawLink(MeshGenerationContext context) {
+            var icon = context.visualElement;
+            bool linked = !(icon.userData is bool value) || value;
+            var rect = icon.contentRect;
+            float cx = Mathf.Round(rect.width / 2f), cy = Mathf.Round(rect.height / 2f);
+            var painter = context.painter2D;
+            painter.strokeColor = linked ? LinkColor : new Color(0.6f, 0.6f, 0.6f);
+            painter.lineWidth = 1.5f;
+            painter.lineJoin = LineJoin.Round;
+            painter.lineCap = LineCap.Round;
+            void Loop(float x0, float x1) {
+                const float cornerRadius = 3f;
+                painter.BeginPath();
+                painter.MoveTo(new Vector2(x0 + cornerRadius, cy - cornerRadius));
+                painter.LineTo(new Vector2(x1 - cornerRadius, cy - cornerRadius));
+                painter.Arc(new Vector2(x1 - cornerRadius, cy), cornerRadius, Angle.Degrees(-90f), Angle.Degrees(90f));
+                painter.LineTo(new Vector2(x0 + cornerRadius, cy + cornerRadius));
+                painter.Arc(new Vector2(x0 + cornerRadius, cy), cornerRadius, Angle.Degrees(90f), Angle.Degrees(270f));
+                painter.ClosePath();
+                painter.Stroke();
+            }
+            Loop(cx - 6.5f, cx + 1f);
+            Loop(cx - 1f, cx + 6.5f);
+            if (!linked) {
+                painter.BeginPath();
+                painter.MoveTo(new Vector2(cx - 4f, cy + 5f));
+                painter.LineTo(new Vector2(cx + 4f, cy - 5f));
+                painter.Stroke();
+            }
+        }
+
+        internal static void SetLink(Button button, bool linked, string tooltip = null) {
+            var icon = button.Q("link-icon");
+            icon.userData = linked;
+            icon.MarkDirtyRepaint();
+            button.tooltip = tooltip;
+        }
+
+        internal static Button IconButton(Texture image, string tooltip, Action click) {
+            var button = MiniButton("", click);
+            button.tooltip = tooltip;
+            button.style.marginLeft = 2f;
+            button.style.alignItems = Align.Center;
+            button.style.justifyContent = Justify.Center;
+            button.Add(new Image { image = image, pickingMode = PickingMode.Ignore, scaleMode = ScaleMode.ScaleToFit, style = { width = 16f, height = 16f, flexShrink = 0f } });
+            return button;
+        }
+
+        internal static Button SearchButton(string tooltip, string title, string empty, Func<List<(string group, string[] names)>> groups, Action<string> pick) {
+            Button button = null;
+            button = IconButton(VAPParameterBehaviorsEditor.SearchContent.image, tooltip, () => new SearchDropdown(title, empty, groups(), pick).Show(button.worldBound));
+            return button;
+        }
+
+        internal const string StatusIconName = "vap-status-icon";
+
+        internal static Image StatusIcon() => new Image { name = StatusIconName, style = { width = 16f, height = 16f, flexShrink = 0f, marginLeft = 2f, display = DisplayStyle.None } };
+
+        internal static Button Select(string title, string empty, string none, Func<List<(string group, string[] names)>> groups, Action<string> pick) {
+            Button button = null;
+            button = new Button(() => new SearchDropdown(title, empty, groups(), pick, none).Show(button.worldBound));
+            button.AddToClassList("unity-base-popup-field__input");
+            button.AddToClassList("unity-popup-field__input");
+            button.style.flexDirection = FlexDirection.Row;
+            button.style.alignItems = Align.Center;
+            button.style.height = Line;
+            button.style.marginLeft = button.style.marginRight = 0f;
+            button.style.marginTop = button.style.marginBottom = 0f;
+            var text = new Label { name = "vap-select-text", pickingMode = PickingMode.Ignore };
+            text.AddToClassList("unity-base-popup-field__text");
+            text.style.unityTextAlign = TextAnchor.MiddleLeft;
+            text.style.overflow = Overflow.Hidden;
+            text.style.textOverflow = TextOverflow.Ellipsis;
+            Grow(text);
+            var status = StatusIcon();
+            status.pickingMode = PickingMode.Position;
+            var arrow = new VisualElement { pickingMode = PickingMode.Ignore };
+            arrow.AddToClassList("unity-base-popup-field__arrow");
+            button.Add(text);
+            button.Add(status);
+            button.Add(arrow);
+            return button;
+        }
+
+        internal static void SetSelect(Button select, string text) {
+            var label = select.Q<Label>("vap-select-text");
+            if (label.text != text) {
+                label.text = text;
+            }
+        }
+
+        internal static Image FieldStatus(TextField field) {
+            var icon = StatusIcon();
+            icon.style.position = Position.Absolute;
+            icon.style.marginLeft = 0f;
+            var input = field.Q(className: TextField.inputUssClassName);
+            field.Add(icon);
+            if (input != null) {
+                icon.userData = input;
+                input.RegisterCallback<GeometryChangedEvent>(_ => {
+                    icon.style.left = input.layout.xMax - 18f;
+                    icon.style.top = input.layout.y + (input.layout.height - 16f) * 0.5f;
+                });
+            }
+            return icon;
+        }
+
+        internal static void SetStatus(Image icon, string tooltip, bool error = false) {
+            icon.style.display = tooltip != null ? DisplayStyle.Flex : DisplayStyle.None;
+            icon.tooltip = tooltip;
+            if (icon.userData is VisualElement input) {
+                input.style.paddingRight = tooltip != null ? 18f : StyleKeyword.Null;
+            }
+            if (tooltip != null) {
+                icon.image = EditorGUIUtility.IconContent(error ? "console.erroricon.sml" : "console.warnicon.sml").image;
+            }
+        }
+
+        internal static void SetOverride(VisualElement element, bool on) {
+            element.style.unityFontStyleAndWeight = on ? FontStyle.Bold : StyleKeyword.Null;
+        }
+
+        internal static void MarkOverride(VisualElement field, bool on) {
+            SetOverride(field, on);
+            var bar = field.hierarchy.Children().FirstOrDefault(element => element.name == "vap-margin-bar");
+            if (bar == null) {
+                if (!on) {
+                    return;
+                }
+                bar = new VisualElement { name = "vap-margin-bar", pickingMode = PickingMode.Ignore };
+                bar.style.position = Position.Absolute;
+                bar.style.top = 0f;
+                bar.style.bottom = 0f;
+                bar.style.width = 2f;
+                bar.style.backgroundColor = VRCFuryWrap.OverrideColor;
+                field.hierarchy.Add(bar);
+                void Place() {
+                    VisualElement margin = null;
+                    for (var element = field.parent; element != null; element = element.parent) {
+                        if (element is ScrollView scroll) {
+                            margin = margin ?? scroll.contentContainer;
+                            break;
+                        }
+                        if (element.GetType().Name == "InspectorElement") {
+                            margin = element;
+                        }
+                    }
+                    bar.style.left = margin != null ? margin.worldBound.x - field.worldBound.x : -2f;
+                }
+                field.RegisterCallback<GeometryChangedEvent>(_ => Place());
+                Place();
+            }
+            bar.style.display = on ? DisplayStyle.Flex : DisplayStyle.None;
+        }
+
+        internal static void SetBar(VisualElement element, bool on) {
+            var bar = element.hierarchy.Children().FirstOrDefault(candidate => candidate.name == "vap-bar");
+            if (bar == null) {
+                if (!on) {
+                    return;
+                }
+                bar = new VisualElement { name = "vap-bar", pickingMode = PickingMode.Ignore };
+                bar.style.position = Position.Absolute;
+                bar.style.left = -2f;
+                bar.style.top = 0f;
+                bar.style.bottom = 0f;
+                bar.style.width = 2f;
+                bar.style.backgroundColor = VRCFuryWrap.OverrideColor;
+                element.hierarchy.Add(bar);
+            }
+            bar.style.display = on ? DisplayStyle.Flex : DisplayStyle.None;
+        }
+
+        internal static void Toggled(Button button, bool on) {
+            button.style.backgroundColor = on ? Selected : StyleKeyword.Null;
+        }
+
+        internal static void ContextMenu(VisualElement element, Action<DropdownMenu> populate, bool first = true) {
+            element.AddManipulator(new ContextualMenuManipulator(null));
+            element.RegisterCallback<ContextualMenuPopulateEvent>(menuEvent => {
+                menuEvent.menu.ClearItems();
+                populate(menuEvent.menu);
+                menuEvent.StopImmediatePropagation();
+            }, first ? TrickleDown.TrickleDown : TrickleDown.NoTrickleDown);
+        }
+
+        internal static void KeepScroll(Action action) {
+            var windows = Resources.FindObjectsOfTypeAll<EditorWindow>().Where(window => window.GetType().Name == "InspectorWindow").ToList();
+            var saved = windows.Select(window => (window, offset: window.rootVisualElement.Q<ScrollView>()?.scrollOffset)).Where(item => item.offset.HasValue).ToList();
+            action();
+            void Restore() {
+                foreach (var (window, offset) in saved) {
+                    var scroll = window != null ? window.rootVisualElement.Q<ScrollView>() : null;
+                    if (scroll != null) {
+                        scroll.scrollOffset = offset.Value;
+                    }
+                }
+            }
+            foreach (var (openWindow, _) in saved) {
+                openWindow.rootVisualElement.schedule.Execute(Restore).Every(16).ForDuration(400);
+            }
+            EditorApplication.delayCall += Restore;
+        }
+
+        internal static void ApplyRevertItems(DropdownMenu menu, IList<SerializedProperty> props, Action after, bool canRevert = true) {
+            foreach (var (label, apply) in VAPEditorGUI.ApplyItems(props)) {
+                menu.AppendAction(label, _ => KeepScroll(() => {
+                    apply();
+                    after?.Invoke();
+                }));
+            }
+            var changed = props.Where(property => property != null && property.prefabOverride).ToList();
+            if (!canRevert) {
+                return;
+            }
+            menu.AppendAction("Revert", _ => KeepScroll(() => {
+                foreach (var property in changed) {
+                    property.serializedObject.Update();
+                    var current = property.serializedObject.FindProperty(property.propertyPath);
+                    if (current != null && current.prefabOverride) {
+                        PrefabUtility.RevertPropertyOverride(current, InteractionMode.UserAction);
+                    }
+                }
+                after?.Invoke();
+            }), changed.Count > 0 ? DropdownMenuAction.Status.Normal : DropdownMenuAction.Status.Disabled);
+        }
+
+        static readonly System.Reflection.PropertyInfo InspectorEditor =
+            typeof(UnityEditor.UIElements.InspectorElement).GetProperty("editor", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic);
+
+        internal static void HideNonPrefabOverrides(VisualElement root, Func<UnityEngine.Object[]> targets) {
+            Every(root, 50, () => {
+                bool prefab = targets().Any(asset => asset is Component component && PrefabUtility.IsPartOfPrefabInstance(component));
+                var inspector = root.GetFirstAncestorOfType<UnityEditor.UIElements.InspectorElement>();
+                var bars = inspector?.Q("unity-prefab-override-bars-container");
+                if (bars != null) {
+                    bars.style.display = prefab ? StyleKeyword.Null : DisplayStyle.None;
+                }
+                if (prefab) {
+                    return;
+                }
+                root.Query(className: UnityEditor.UIElements.BindingExtensions.prefabOverrideUssClassName).ForEach(element => element.RemoveFromClassList(UnityEditor.UIElements.BindingExtensions.prefabOverrideUssClassName));
+            });
+        }
+
+        internal static void Every(VisualElement element, long ms, Action action) {
+            element.schedule.Execute(() => {
+                if (!Stale(element)) {
+                    action();
+                }
+            }).Every(ms);
+        }
+
+        static bool Stale(VisualElement element) {
+            if (element.panel == null) {
+                return true;
+            }
+            for (var currentElement = element; currentElement != null; currentElement = currentElement.parent) {
+                if (currentElement is UnityEditor.UIElements.InspectorElement inspector) {
+                    if (InspectorEditor == null) {
+                        return false;
+                    }
+                    var editor = InspectorEditor.GetValue(inspector) as UnityEditor.Editor;
+                    if (editor == null) {
+                        VAPReloadRefresh.Rebuild();
+                        return true;
+                    }
+                    return editor.targets.Any(asset => asset == null);
+                }
+            }
+            return false;
+        }
+
+        internal static bool Focused(VisualElement element) {
+            var focused = element.panel?.focusController?.focusedElement as VisualElement;
+            for (var currentElement = focused; currentElement != null; currentElement = currentElement.parent) {
+                if (currentElement == element) {
+                    return true;
+                }
+            }
+            return false;
+        }
+
+        internal static void Set<T>(BaseField<T> field, T value) {
+            if (!Focused(field) && !EqualityComparer<T>.Default.Equals(field.value, value)) {
+                field.SetValueWithoutNotify(value);
+            }
+        }
+
+        internal static VisualElement PickerField(string label, string tooltip, string path, Func<IEnumerable<string>> names, string empty, Func<SerializedObject> so) {
+            var field = new TextField(label) { bindingPath = path, tooltip = tooltip };
+            field.AddToClassList(TextField.alignedFieldUssClassName);
+            Grow(field);
+            field.style.marginRight = 0f;
+            var pick = SearchButton("Pick a Blendshapes Set from this avatar.", "Blendshapes Set", empty, () => {
+                var list = names().OrderBy(name => name).ToArray();
+                return list.Length > 0 ? new List<(string, string[])> { ("Blendshapes Set", list) } : new List<(string, string[])>();
+            }, value => {
+                var serialized = so();
+                serialized.Update();
+                serialized.FindProperty(path).stringValue = value;
+                serialized.ApplyModifiedProperties();
+            });
+            var row = Row(field, pick);
+            row.style.marginRight = 3f;
+            return row;
+        }
+
+        internal static HelpBoxMessageType Type(MessageType type) {
+            if (type == MessageType.Error) {
+                return HelpBoxMessageType.Error;
+            } else if (type == MessageType.Warning) {
+                return HelpBoxMessageType.Warning;
+            } else if (type == MessageType.Info) {
+                return HelpBoxMessageType.Info;
+            } else {
+                return HelpBoxMessageType.None;
+            }
+        }
+
+        internal static HelpBox Status(long ms, Func<(string text, MessageType type)> make) {
+            var box = new HelpBox("", HelpBoxMessageType.None);
+            void Refresh() {
+                var (text, type) = make();
+                box.style.display = string.IsNullOrEmpty(text) ? DisplayStyle.None : DisplayStyle.Flex;
+                box.text = text ?? "";
+                box.messageType = Type(type);
+            }
+            Refresh();
+            Every(box, ms, Refresh);
+            return box;
+        }
+
+        internal static Action Placeholder(TextField field, Func<string> text) {
+            var label = new Label { pickingMode = PickingMode.Ignore };
+            label.RegisterCallback<ChangeEvent<string>>(change => change.StopImmediatePropagation());
+            label.style.position = Position.Absolute;
+            label.style.left = 3f;
+            label.style.top = 0f;
+            label.style.bottom = 0f;
+            label.style.unityTextAlign = TextAnchor.MiddleLeft;
+            label.style.opacity = 0.5f;
+            label.style.overflow = Overflow.Hidden;
+            var input = field.Q(className: TextField.inputUssClassName);
+            field.Add(label);
+            if (input != null) {
+                input.RegisterCallback<GeometryChangedEvent>(_ => {
+                    label.style.left = input.layout.x + 3f;
+                    label.style.right = field.layout.width - input.layout.xMax;
+                });
+            }
+            void Update() {
+                string value = text() ?? "";
+                if (label.text != value) {
+                    label.text = value;
+                }
+                label.style.display = string.IsNullOrEmpty(field.value) && !field.showMixedValue && !Focused(field) && !string.IsNullOrEmpty(value) ? DisplayStyle.Flex : DisplayStyle.None;
+            }
+            field.RegisterValueChangedCallback(_ => Update());
+            field.RegisterCallback<FocusInEvent>(_ => Update());
+            field.RegisterCallback<FocusOutEvent>(_ => Update());
+            return Update;
+        }
+
+        internal static UnityEditor.UIElements.ToolbarSearchField Search(Action<string> changed) {
+            var field = new UnityEditor.UIElements.ToolbarSearchField();
+            field.style.flexGrow = 1f;
+            field.style.width = StyleKeyword.Auto;
+            field.style.marginLeft = 0f;
+            field.style.marginRight = 4f;
+            field.RegisterValueChangedCallback(change => changed(change.newValue ?? ""));
+            return field;
+        }
+
+        internal static VisualElement Resizer(Func<float> get, Action<float> set) {
+            var handle = new VisualElement { style = { height = 8f, alignItems = Align.Center, justifyContent = Justify.Center } };
+            var grip = new VisualElement { pickingMode = PickingMode.Ignore, style = { width = 30f, height = 2f, backgroundColor = new Color(0.5f, 0.5f, 0.5f, 0.5f) } };
+            handle.Add(grip);
+            float start = 0f, height = 0f;
+            bool dragging = false;
+            handle.RegisterCallback<PointerEnterEvent>(_ => grip.style.backgroundColor = new Color(0.5f, 0.5f, 0.5f, 0.9f));
+            handle.RegisterCallback<PointerLeaveEvent>(_ => {
+                if (!dragging) {
+                    grip.style.backgroundColor = new Color(0.5f, 0.5f, 0.5f, 0.5f);
+                }
+            });
+            handle.RegisterCallback<PointerDownEvent>(pointerDown => {
+                if (pointerDown.button != 0) {
+                    return;
+                }
+                dragging = true;
+                start = pointerDown.position.y;
+                height = get();
+                handle.CapturePointer(pointerDown.pointerId);
+                pointerDown.StopPropagation();
+            });
+            handle.RegisterCallback<PointerMoveEvent>(pointerMove => {
+                if (dragging) {
+                    set(height + pointerMove.position.y - start);
+                }
+            });
+            handle.RegisterCallback<PointerUpEvent>(pointerUp => {
+                dragging = false;
+                handle.ReleasePointer(pointerUp.pointerId);
+                grip.style.backgroundColor = new Color(0.5f, 0.5f, 0.5f, 0.5f);
+            });
+            return handle;
+        }
+
+        internal static VisualElement OnlyOne(string what, Func<Component> other, VisualElement content) {
+            var root = new VisualElement();
+            var box = new HelpBox("", HelpBoxMessageType.Error);
+            root.Add(box);
+            root.Add(content);
+            void Refresh() {
+                var found = other();
+                box.style.display = found != null ? DisplayStyle.Flex : DisplayStyle.None;
+                content.style.display = found != null ? DisplayStyle.None : DisplayStyle.Flex;
+                if (found != null) {
+                    box.text = VAPEditorGUI.OnlyOne(what, found);
+                }
+            }
+            Refresh();
+            Every(root, 300, Refresh);
+            return root;
+        }
+
+    }
+
+    internal class VAPBox {
+        readonly string key;
+        readonly bool persistent;
+        readonly bool openByDefault;
+        readonly bool collapsible;
+        readonly Foldout foldout;
+        readonly Label right;
+        readonly VisualElement rightBox;
+        VisualElement error;
+        Label description;
+        Label disabledLabel;
+        VisualElement descriptionLine;
+        bool allowed = true;
+        bool flushBody;
+        Color? background;
+        const float BodyMargin = 6f;
+        const float BodyPadding = 4f;
+
+        internal VisualElement Root { get; }
+        internal VisualElement Body => foldout.contentContainer;
+        internal Func<SerializedProperty[]> Overrides { get; set; }
+        internal bool Open => foldout.value;
+        internal Action AfterRevert { get; set; }
+
+        internal VAPBox(string key, string text, bool persistent = true, bool openByDefault = false, bool collapsible = true) {
+            this.key = key;
+            this.persistent = persistent;
+            this.openByDefault = openByDefault;
+            this.collapsible = collapsible;
+            Root = new VisualElement();
+            foldout = new Foldout { text = text, value = collapsible && IsOpen() };
+            VAPFoldout.StyleBox(Root, foldout.contentContainer, true);
+            foldout.contentContainer.style.marginLeft = BodyMargin;
+            foldout.contentContainer.style.paddingLeft = BodyPadding;
+            foldout.contentContainer.style.paddingRight = BodyPadding;
+            foldout.contentContainer.style.paddingBottom = 4f;
+            var toggle = foldout.Q<Toggle>();
+            toggle.style.height = 26f;
+            toggle.style.marginLeft = 0f;
+            toggle.style.marginRight = 0f;
+            toggle.style.marginTop = 0f;
+            toggle.style.marginBottom = 0f;
+            toggle.style.paddingLeft = 4f;
+            if (!collapsible) {
+                var arrow = toggle.Q(className: Foldout.checkmarkUssClassName);
+                if (arrow != null) {
+                    arrow.style.display = DisplayStyle.None;
+                }
+                toggle.focusable = false;
+            }
+            var input = toggle.Q(className: Toggle.inputUssClassName) ?? toggle;
+            input.style.flexGrow = 1f;
+            input.style.minWidth = 0f;
+            var title = toggle.Q<Label>(className: Toggle.textUssClassName);
+            if (title != null) {
+                title.style.flexShrink = 0f;
+                title.style.flexGrow = 0f;
+                title.style.marginRight = 8f;
+                if (!collapsible) {
+                    title.style.marginLeft = 4f;
+                }
+            }
+            rightBox = new VisualElement { style = { flexGrow = 1f, flexShrink = 1f, minWidth = 0f, maxWidth = Length.Percent(60f), marginLeft = StyleKeyword.Auto, marginRight = 8f, flexDirection = FlexDirection.Row, alignItems = Align.Center, justifyContent = Justify.FlexEnd } };
+            right = new Label { style = { unityTextAlign = TextAnchor.MiddleRight, fontSize = 10f, flexShrink = 1f, minWidth = 0f, overflow = Overflow.Hidden, whiteSpace = WhiteSpace.NoWrap, textOverflow = TextOverflow.Ellipsis } };
+            rightBox.Add(right);
+            input.Add(rightBox);
+            foldout.RegisterValueChangedCallback(change => {
+                if (change.target != foldout) {
+                    return;
+                }
+                if (!collapsible) {
+                    foldout.SetValueWithoutNotify(change.previousValue);
+                    return;
+                }
+                if (!allowed && change.newValue) {
+                    foldout.SetValueWithoutNotify(false);
+                    return;
+                }
+                SetOpen(change.newValue);
+            });
+            VAPUI.ContextMenu(toggle, menu => {
+                if (Overrides != null) {
+                    VAPUI.ApplyRevertItems(menu, Overrides() ?? Array.Empty<SerializedProperty>(), AfterRevert);
+                }
+            });
+            Root.Add(foldout);
+        }
+
+        internal string Description {
+            set {
+                if (description == null) {
+                    description = new Label { style = { whiteSpace = WhiteSpace.Normal, fontSize = 11f, marginTop = 2f, marginBottom = 2f, paddingLeft = 0f, marginLeft = 0f } };
+                    description.style.color = EditorGUIUtility.isProSkin ? new Color(0.7f, 0.7f, 0.7f) : new Color(0.35f, 0.35f, 0.35f);
+                    descriptionLine = new VisualElement { style = { height = 1f, flexShrink = 0f, backgroundColor = VAPUI.Separator, marginTop = 2f, marginBottom = 4f } };
+                    Body.Insert(0, description);
+                    Body.Insert(1, descriptionLine);
+                    IndentDescription();
+                }
+                description.text = value ?? "";
+                description.style.display = descriptionLine.style.display = string.IsNullOrEmpty(value) ? DisplayStyle.None : DisplayStyle.Flex;
+            }
+        }
+
+        internal void FlushBody() {
+            flushBody = true;
+            Body.style.marginLeft = 0f;
+            Body.style.paddingLeft = 0f;
+            IndentDescription();
+        }
+
+        void IndentDescription() {
+            if (!flushBody || description == null) {
+                return;
+            }
+            description.style.marginLeft = BodyMargin + BodyPadding;
+            descriptionLine.style.marginLeft = BodyMargin + BodyPadding;
+        }
+
+        internal void AddRight(VisualElement element) {
+            element.RegisterCallback<PointerDownEvent>(pointerDown => pointerDown.StopPropagation());
+            element.RegisterCallback<PointerUpEvent>(pointerUp => pointerUp.StopPropagation());
+            element.RegisterCallback<ClickEvent>(click => click.StopPropagation());
+            element.style.marginLeft = 4f;
+            rightBox.Add(element);
+        }
+
+        internal void SetBackground(Color color) {
+            background = color;
+            Root.style.backgroundColor = color;
+        }
+
+        internal void SetExpanded(bool open) {
+            if (foldout.value != open) {
+                foldout.SetValueWithoutNotify(open);
+            }
+        }
+
+        internal Action AddEnabled(Func<bool> get, Action<bool> set, Func<bool> locked, Func<bool> mixed = null, string tooltip = null) {
+            var label = new Label { style = { unityTextAlign = TextAnchor.MiddleRight, fontSize = 10f } };
+            var check = new Toggle();
+            check.style.marginLeft = check.style.marginRight = 0f;
+            check.RegisterValueChangedCallback(change => {
+                if (change.target == check) {
+                    set(change.newValue);
+                }
+            });
+            AddRight(label);
+            AddRight(check);
+            return () => {
+                bool on = get();
+                bool isLocked = locked();
+                label.text = on ? "Enabled" : "Disabled";
+                label.tooltip = isLocked ? "Use Edit in Prefab to change it." : tooltip ?? "";
+                check.tooltip = label.tooltip;
+                check.SetValueWithoutNotify(on);
+                check.showMixedValue = mixed != null && mixed();
+                check.SetEnabled(!isLocked);
+                label.SetEnabled(!isLocked);
+            };
+        }
+
+        internal void SetError(string message) {
+            if (error == null) {
+                if (message == null) {
+                    return;
+                }
+                error = VAPUI.ErrorBox(message);
+                error.style.marginLeft = error.style.marginRight = 6f;
+                error.style.marginBottom = 4f;
+                foldout.hierarchy.Insert(1, error);
+            }
+            error.Q<Label>().text = message ?? "";
+            error.style.display = message != null ? DisplayStyle.Flex : DisplayStyle.None;
+        }
+
+        internal void SetDependencyDisabled(bool disabled) {
+            if (disabledLabel == null) {
+                disabledLabel = new Label("Disabled") { style = { unityTextAlign = TextAnchor.MiddleRight, fontSize = 10f } };
+                rightBox.Add(disabledLabel);
+            }
+            disabledLabel.style.display = disabled ? DisplayStyle.Flex : DisplayStyle.None;
+            right.style.display = disabled ? DisplayStyle.None : DisplayStyle.Flex;
+            SetAllowed(!disabled, true);
+        }
+
+        internal void SetAllowed(bool on, bool keepOpenState = false) {
+            if (allowed == on) {
+                return;
+            }
+            allowed = on;
+            Root.style.backgroundColor = background ?? VAPFoldout.Background(on);
+            var title = foldout.Q<Toggle>().Q<Label>(className: Toggle.textUssClassName);
+            if (title != null) {
+                title.style.color = on ? StyleKeyword.Null : (StyleColor)VAPFoldout.DisabledText;
+            }
+            if (!collapsible) {
+                return;
+            }
+            if (!on && foldout.value) {
+                foldout.SetValueWithoutNotify(false);
+                if (!keepOpenState) {
+                    SetOpen(false);
+                }
+            } else if (on && keepOpenState && IsOpen()) {
+                foldout.SetValueWithoutNotify(true);
+            }
+        }
+
+        internal void SetHeader(string left, string rightText, bool changed) {
+            if (foldout.text != left) {
+                foldout.text = left;
+            }
+            var title = foldout.Q<Toggle>().Q<Label>(className: Toggle.textUssClassName);
+            if (title != null) {
+                VAPUI.SetOverride(title, changed);
+            }
+            right.text = rightText ?? "";
+            VAPUI.SetBar(Root, changed);
+        }
+
+        bool IsOpen() => persistent ? EditorPrefs.GetBool(key, openByDefault) : SessionState.GetBool(key, openByDefault);
+
+        void SetOpen(bool open) {
+            if (persistent) {
+                EditorPrefs.SetBool(key, open);
+            } else {
+                SessionState.SetBool(key, open);
+            }
+        }
+    }
+}
+#endif

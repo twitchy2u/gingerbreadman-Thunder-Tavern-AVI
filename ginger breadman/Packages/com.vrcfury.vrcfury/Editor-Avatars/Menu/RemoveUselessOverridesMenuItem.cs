@@ -1,0 +1,63 @@
+﻿using System;
+using System.Linq;
+using UnityEditor;
+using UnityEngine;
+using VF.Exceptions;
+using VF.Utils;
+
+namespace VF.Menu {
+    internal static class RemoveUselessOverridesMenuItem {
+        [VFInit]
+        private static void InitHierarchyMenu() {
+            MenuUtils.AddAvatarHierarchyCommand("Cleanup Useless Overrides", obj => VRCFuryBuildContext.Run(() => Run(obj)));
+        }
+
+        private static void Run(VFGameObject avatarObj) {
+            if (!DialogUtils.DisplayDialog(
+                    "Useless Override Cleanup",
+                    "This utility will remove all useless prefab overrides from the selected avatar." +
+                    " These overrides have the same value as the base prefab. Removing them can be useful after using Unity's Reconnect Prefab feature." +
+                    "\n\nContinue?",
+                    "Yes",
+                    "Cancel"
+                )) return;
+
+            foreach (var obj in avatarObj.GetSelfAndAllChildren()) {
+                Cleanup(obj);
+            }
+        }
+
+        private static void Cleanup(VFGameObject obj) {
+            if (!PrefabUtility.IsOutermostPrefabInstanceRoot(obj)) return;
+            Debug.Log(obj.GetDebugPath());
+            var overrides = PrefabUtility.GetPropertyModifications(obj);
+            PrefabUtility.SetPropertyModifications(obj, overrides.Where(ShouldKeepModification).ToArray());
+        }
+
+        private static bool ShouldKeepModification(PropertyModification o) {
+            var component = o.target as UnityEngine.Component;
+            if (component == null) return true;
+            using var so = new SerializedObject(component);
+            var originalProp = so.FindProperty(o.propertyPath);
+            if (originalProp == null || originalProp.propertyType != SerializedPropertyType.Float) return true;
+            var originalValue = originalProp.floatValue;
+            var overrideValueStr = o.value;
+            if (!float.TryParse(overrideValueStr, out var overrideValue)) return true;
+
+            if (IsClose(originalValue, overrideValue, o.propertyPath.Contains("Scale"))) {
+                return false;
+            }
+
+            //Debug.Log(component.owner().GetPath() + " " + o.propertyPath + " " + originalValue + " -> " + overrideValue + " " + (Math.Abs((originalValue - overrideValue) / originalValue)));
+            return true;
+        }
+
+        private static bool IsClose(float a, float b, bool isScale) {
+            if (!isScale) {
+                if (Math.Abs(a - b) < 0.001) return true;
+            }
+            if (a == 0 || b == 0) return a == b;
+            return Math.Abs((a - b) / a) < 0.001;
+        }
+    }
+}

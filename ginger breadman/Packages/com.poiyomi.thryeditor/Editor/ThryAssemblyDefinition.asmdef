@@ -1,0 +1,22 @@
+{
+    "name": "ThryAssemblyDefinition",
+    "rootNamespace": "",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.vrchat.base",
+            "expression": "3.10.6",
+            "define": "VRC_UNDO_POSTPROCESSOR"
+        }
+    ],
+    "noEngineReferences": false
+}
